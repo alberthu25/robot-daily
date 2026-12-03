@@ -1,198 +1,232 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2026-12-03 早间版 · 订正版｜机器人产业链每日跟踪</title><style>
-:root{--ink:#111820;--ground:#eef1f0;--panel:#fff;--rule:#ccd5d7;--soft:#e6ebec;--muted:#5f6c72;
---teal:#0f6e6a;--teal-soft:#e4f0ef;--amber:#9c6412;--amber-soft:#f8f1e2;--red:#a1332a;
---green:#1f7a3d;--warn:#b00020;--warn-soft:#fdf1f2;
---serif:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,SimSun,serif;
---sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
---mono:ui-monospace,"JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;}
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>机器人产业链每日跟踪 · 2026-12-03 下午版</title><style>
+:root{--bg:#eef2f1;--card:#fff;--line:#d9e1e2;--line2:#e9eeef;--ink:#13202a;--ink2:#34434d;--mut:#66747c;
+--teal:#0e6b66;--teal2:#0b4f4b;--teal-s:#e5f1ef;--deep:#103f3b;--red:#b42f2a;--red-s:#fbecea;--grn:#1d7a4c;--grn-s:#e7f4ec;
+--amb:#9a6500;--amb-s:#fbf1dc;--side:248px;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--sans);
-font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px 80px}
-.masthead{border-bottom:2px solid var(--ink);padding:36px 0 14px;margin-bottom:0}
-.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
-h1{font-family:var(--serif);font-size:31px;font-weight:700;line-height:1.25;margin:10px 0 5px}
-h1 span{display:block;font-size:14px;font-weight:500;color:var(--muted);margin-top:8px;font-family:var(--sans)}
-.ed{display:inline-block;font-family:var(--mono);font-size:12px;background:var(--ink);color:#fff;padding:3px 10px;margin-left:10px;vertical-align:middle;letter-spacing:.08em}
-.meta{display:flex;flex-wrap:wrap;gap:0 22px;font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:13px}
-.meta b{color:var(--ink);font-weight:600}
-nav.toc{position:sticky;top:0;z-index:5;background:var(--ground);border-bottom:1px solid var(--rule);
-display:flex;gap:4px 16px;flex-wrap:wrap;padding:9px 0;font-size:12.5px}
-nav.toc a{border:none;color:#3c4a51}nav.toc a:hover{color:var(--teal)}
-h2{font-family:var(--serif);font-size:21px;font-weight:700;margin:44px 0 4px;padding-top:15px;
-border-top:1px solid var(--ink);display:flex;align-items:baseline;gap:11px;scroll-margin-top:48px}
-h2 .num{font-family:var(--mono);font-size:11.5px;color:var(--teal);letter-spacing:.1em;font-weight:600}
-.hint{font-size:12.5px;color:var(--muted);margin:2px 0 14px;line-height:1.7}
-h3{font-family:var(--serif);font-size:18px;font-weight:700;margin:9px 0 8px;line-height:1.45}
-h4{font-size:14px;font-weight:600;margin:22px 0 8px}
-p{margin:9px 0}
-a{color:var(--teal);text-decoration:none;border-bottom:1px solid var(--soft)}
-a:hover{border-bottom-color:var(--teal)}
-.bl{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--ink);margin:12px 0 0}
-.blr{display:flex;gap:15px;padding:15px 22px;border-bottom:1px solid var(--soft);align-items:flex-start}
-.blr:last-child{border-bottom:none}
-.blr .n{font-family:var(--mono);font-size:20px;font-weight:700;color:var(--rule);line-height:1.3;flex:none;width:26px}
-.blr .bd{flex:1;min-width:0}
-.blr .t{font-size:15.5px;font-weight:600;line-height:1.65}
-.blr .s{font-size:13px;color:#48555c;margin-top:5px;line-height:1.7}
-.blr .k{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;color:var(--teal);
-background:var(--teal-soft);padding:3px 8px;border-radius:2px;flex:none;margin-top:4px;white-space:nowrap}
-.item{background:var(--panel);border:1px solid var(--rule);padding:19px 23px;margin:14px 0}
-.ih{display:flex;align-items:center;gap:9px;margin-bottom:5px;flex-wrap:wrap}
-.rk{font-family:var(--mono);font-size:19px;font-weight:700;color:var(--rule);margin-right:2px}
-.tg{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--teal);background:var(--teal-soft);padding:3px 8px}
-.age{font-family:var(--mono);font-size:10px;letter-spacing:.05em;padding:3px 8px;background:#f0f3f4;color:#3c4a51;border-radius:2px}
-.age.new{background:#fdeee9;color:#a1332a;font-weight:600}
-.trust{font-family:var(--mono);font-size:9.5px;letter-spacing:.04em;padding:3px 7px;border:1px solid var(--rule);color:var(--muted);border-radius:2px}
-.stage{font-family:var(--mono);font-size:9.5px;padding:3px 7px;background:var(--amber-soft);color:var(--amber);border-radius:2px}
-.chan{font-family:var(--mono);font-size:10.5px;color:var(--muted);margin:0 0 12px}
-.tk{background:#f7faf9;border-left:3px solid var(--teal);padding:11px 15px;margin:0 0 14px;font-size:14.5px;font-weight:600;line-height:1.7}
-.blk{margin:13px 0}
-.kicker{font-family:var(--mono);font-size:10px;letter-spacing:.13em;color:var(--muted);margin-bottom:5px}
-.blk ul{margin:5px 0;padding-left:19px}.blk li{margin:6px 0}.blk li::marker{color:var(--rule)}
-.view{background:var(--amber-soft);border-left:2px solid var(--amber);padding:11px 15px 11px 7px}
-.view ul{padding-left:21px}
-.mx{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0}
-.chip{font-size:11.5px;padding:4px 10px;border:1px solid var(--rule);background:#fafbfb;display:inline-flex;gap:6px;align-items:baseline;white-space:nowrap}
-.chip b{font-weight:600}
-.chip.p2{background:#8f2b22;border-color:#7a241c;color:#fff}.chip.p2 b{color:#fff}
-.chip.p1{background:#d4574a;border-color:#c04a3e;color:#fff}.chip.p1 b{color:#fff}
-.chip.n0{background:#fff;border-color:var(--rule);color:var(--muted)}
-.chip.allneu{padding:5px 14px;font-size:12px}
-.chip.m1{background:#a8d5b8;border-color:#8dc4a1;color:#14522a}
-.chip.m2{background:#1f7a3d;border-color:#186331;color:#fff}.chip.m2 b{color:#fff}
-.why{font-size:12.5px;color:#48555c;margin:7px 0 0;line-height:1.7}
-.why ul{margin:4px 0;padding-left:19px}.why li{margin:3px 0}
-.srcs{font-size:11.5px;color:var(--muted);border-top:1px solid var(--soft);padding-top:9px;margin-top:12px;line-height:1.9}
-.srcs b{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;margin-right:9px}
-.vd{background:#f7faf9;border:1px solid var(--teal);border-left:4px solid var(--teal);padding:11px 15px;margin:14px 0 4px}
-.vd .kicker{color:var(--teal)}
-.vd p{margin:4px 0;font-size:14px;line-height:1.7}.vd p.c{font-weight:600}.vd p.x{font-size:12.5px;color:#48555c}
-.imp{margin:8px 0;padding:8px 12px;background:#fff;border:1px solid var(--soft)}
-.imp b{font-size:12.5px}
-.imp ul{margin:4px 0 0;padding-left:19px}.imp li{font-size:13.5px;line-height:1.7;margin:3px 0}
-.ten{margin:12px 0 0}.ten .kicker{margin-bottom:2px}
-.risk{margin:6px 0;padding:6px 10px;background:#eef7f1;border-left:3px solid var(--green);font-size:13.5px;line-height:1.7}
-.risk b{color:var(--green)}
-.bf{background:var(--panel);border:1px solid var(--rule);margin:12px 0}
-.bfi{padding:10px 18px;border-bottom:1px solid var(--soft);font-size:13.5px;line-height:1.75}
-.bfi:last-child{border-bottom:none}
-.bfn{color:#0f6e6a;font-weight:600}
-.bfs{font-size:11.5px;color:var(--muted)}
-.bfr{font-size:10.5px;background:#e3f1e8;color:#14522a;padding:1px 6px;margin-left:6px;border-radius:2px}
-.tw{overflow-x:auto;background:var(--panel);border:1px solid var(--rule);margin:12px 0}
-table{border-collapse:collapse;width:100%;font-size:13px}
-th{background:#f5f8f8;font-weight:600;text-align:left;padding:9px 11px;border-bottom:1px solid var(--rule);white-space:nowrap;font-size:11.5px;color:var(--muted)}
-td{padding:9px 11px;border-bottom:1px solid var(--soft);vertical-align:top;line-height:1.65}
-tr:last-child td{border-bottom:none}
-td.num,th.num{text-align:right;font-family:var(--mono);font-size:12px;white-space:nowrap}
-td.nm{font-weight:600;white-space:nowrap}
-td.cd{font-family:var(--mono);font-size:11px;color:var(--muted);white-space:nowrap}
-tr.grp td{background:#f5f8f8;font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;color:var(--teal);padding:6px 11px}
-.up{color:var(--red)}.dn{color:var(--green)}
-.lv{font-family:var(--mono);font-size:10.5px;padding:2px 8px;border-radius:2px;white-space:nowrap;display:inline-block}
-.lv-g{background:#fdeee9;color:#a1332a;font-weight:600}
-.lv-y{background:var(--amber-soft);color:var(--amber)}
-.lv-r{background:#e3f1e8;color:#14522a}
-.lv-n{background:#f0f3f4;color:#5f6c72}
-.limits{background:var(--panel);border:1px solid var(--rule);padding:14px 20px;margin:12px 0}
-.limits ol{margin:5px 0;padding-left:19px}.limits li{margin:7px 0;font-size:12.5px;line-height:1.7}
-.legend{background:var(--panel);border:1px solid var(--rule);padding:12px 17px;font-size:12px;color:var(--muted);margin:12px 0;line-height:1.7}
-.empty{background:var(--panel);border:1px dashed var(--rule);padding:18px;text-align:center;color:var(--muted);font-size:13px}
-footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--rule);font-size:11.5px;color:var(--muted)}
-@media(max-width:720px){
-.wrap{padding:0 14px 60px}h1{font-size:24px}.item{padding:15px 15px}
-.blr{padding:12px 15px;display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px 12px}
-.blr .n{grid-column:1;grid-row:1}.blr .k{grid-column:2;grid-row:1;justify-self:start;margin-top:0}
-.blr .bd{grid-column:1 / -1;grid-row:2}
-.cal table{min-width:680px}
-nav.toc{font-size:12px;gap:2px 12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.72 -apple-system,"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+.app{display:grid;grid-template-columns:var(--side) minmax(0,1fr);min-height:100vh}.app>*{min-width:0}
+/* ---------- 侧栏 ---------- */
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;display:flex;flex-direction:column}
+.brand{display:flex;gap:10px;align-items:center;padding:2px 6px 16px;border-bottom:1px solid var(--line2);margin-bottom:12px}
+.brand .lg{width:34px;height:34px;border-radius:8px;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:.5px}
+.brand b{display:block;font-size:15px;line-height:1.3}.brand span{font-size:11.5px;color:var(--mut)}
+.grp{font-size:11px;color:var(--mut);letter-spacing:.08em;margin:14px 8px 6px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;color:var(--ink2);font-size:13.5px;line-height:1.35}
+.nav a:hover{background:#f2f6f6;text-decoration:none}
+.nav a.on{background:var(--teal-s);color:var(--teal2);font-weight:600}
+.nav a svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav a .ct{margin-left:auto;font-size:11px;color:var(--mut);font-weight:400;background:#f0f4f4;border-radius:9px;padding:0 7px}
+.nav .subs{display:none;margin:2px 0 6px 18px;border-left:1px solid var(--line);padding-left:6px}
+.nav .subs.open{display:block}
+.nav .subs a{font-size:12.5px;padding:5px 8px;color:var(--mut)}
+.nav .subs a .d{width:6px;height:6px;border-radius:50%;flex:none;background:#c6d0d2}
+.nav .subs a .d.m{background:var(--grn)}.nav .subs a .d.p{background:var(--red)}
+.nav .subs a.on{color:var(--teal2);background:transparent;font-weight:600}
+.side .foot{margin-top:auto;padding:14px 8px 0;border-top:1px solid var(--line2);font-size:11.5px;color:var(--mut);line-height:1.6}
+.side .foot b{color:var(--ink2);font-weight:600}
+/* ---------- 主区 ---------- */
+.main{min-width:0;padding:22px 34px 40px;max-width:1480px}
+.top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
+.top .crumb{font-size:12.5px;color:var(--mut)}.top h1{font-size:22px;margin:2px 0 0;letter-spacing:.02em}
+.top .meta{font-size:12px;color:var(--mut);text-align:right;line-height:1.7}.top .meta b{color:var(--ink2);font-weight:600}
+.badge{display:inline-block;font-size:11px;padding:1px 8px;border-radius:10px;background:var(--amb-s);color:var(--amb);font-weight:600;margin-left:8px;vertical-align:3px}
+.edn{font-size:12.5px;color:var(--mut);background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 12px;margin:0 0 16px}
+.panel{display:block}
+body.tabs .panel{display:none}body.tabs .panel.show{display:block}
+.ph{display:flex;align-items:baseline;gap:12px;margin:2px 0 4px}
+.panel h2{font-size:19px;margin:0;display:flex;align-items:baseline;gap:10px}
+.panel h2 .num{font-family:var(--mono);font-size:12px;color:var(--teal);background:var(--teal-s);padding:1px 7px;border-radius:4px;font-weight:600}
+.panel .hint{font-size:12.5px;color:var(--mut);margin:2px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px}
+/* ---------- 总览 ---------- */
+.ov{margin-bottom:12px}
+.hero{background:linear-gradient(135deg,#103f3b,#0d5752);color:#eaf4f2;border-radius:12px;padding:14px 22px 15px}
+.hero .k{font-size:11.5px;letter-spacing:.12em;color:#9fd1c9}
+.hero h2{color:#fff;font-size:18px;line-height:1.5;margin:3px 0 6px}
+.hero p{margin:0;font-size:13.5px;line-height:1.75;color:#d9ece8}
+.hero .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 26px;margin:2px 0 6px;padding:0;list-style:none}
+.hero .pts a{display:flex;gap:8px;align-items:flex-start;color:#e6f3f0;font-size:13.5px;line-height:1.6;padding:2px 0}
+.hero .pts a:hover{color:#fff;text-decoration:none}.hero .pts a:hover span.t{text-decoration:underline}
+.hero .pts .i{flex:none;font-family:var(--mono);font-size:11px;font-weight:700;color:#103f3b;background:#9fd1c9;border-radius:4px;padding:0 5px;margin-top:3px;line-height:1.5}
+.hero p.rt{font-size:12.5px;color:#b9dcd6;border-top:1px solid rgba(255,255,255,.14);padding-top:6px;margin-top:4px}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kp{padding:13px 15px}.kp .l{font-size:12px;color:var(--mut)}.kp .v{font-size:22px;font-weight:700;letter-spacing:.01em;margin:3px 0 0;font-variant-numeric:tabular-nums}
+.kp .dl{font-size:12px;font-weight:600}.kp .n{font-size:11.5px;color:var(--mut);margin-top:2px}
+.up{color:var(--red)}.dn{color:var(--grn)}.flat{color:var(--mut)}
+.secttl{display:flex;align-items:baseline;gap:10px;margin:14px 0 8px}
+.secttl h3{margin:0;font-size:16px}.secttl.cl{margin-top:18px}.secttl.cl h2{font-size:17px}.secttl span{font-size:12px;color:var(--mut)}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.bd{padding:7px 11px 8px;border-left:4px solid #c6d0d2;border-radius:9px}
+.bd.s2,.bd.s1{border-left-color:var(--red)}.bd.s-1,.bd.s-2{border-left-color:var(--grn)}
+.bd .r1{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.bd .nm{font-weight:700;font-size:14px}.bd .cd{font-family:var(--mono);font-size:10.5px;color:var(--mut);margin-left:5px}
+.bd .px{font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd .r1>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.bd .r2{display:flex;gap:7px;align-items:flex-start;margin-top:3px}
+.bd .st{flex:none;display:inline-block;font-size:11px;font-weight:600;padding:0 7px;border-radius:9px;line-height:1.7;margin-top:1px}
+.st.p2,.st.p1{background:var(--red-s);color:var(--red)}.st.m1,.st.m2{background:var(--grn-s);color:var(--grn)}.st.n0{background:#eef2f3;color:var(--ink2)}
+.bd .nt{font-size:12px;color:var(--ink2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 核心结论卡片 */
+.core{padding:20px 24px 16px;margin:0 0 14px;scroll-margin-top:14px}
+.core .ch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.core .no{font-family:var(--mono);font-weight:700;font-size:13px;color:#fff;background:var(--deep);border-radius:6px;padding:2px 8px}
+.core .tg{font-size:12px;color:var(--teal2);background:var(--teal-s);border-radius:10px;padding:1px 9px}
+.core .gos{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}.core .go{font-size:12.5px;font-weight:600}
+.core h3{font-size:17px;line-height:1.55;margin:10px 0 12px;color:var(--ink)}
+.core .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px}
+.kk{font-size:11.5px;font-weight:700;color:var(--teal);letter-spacing:.08em;margin-bottom:4px}
+.core .g2 p{margin:0;font-size:14px;line-height:1.85;color:var(--ink2)}
+.imp{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:13px}
+.imp th{font-size:11.5px;color:var(--mut);font-weight:600;text-align:left;border-bottom:1px solid var(--line);padding:5px 8px}
+.imp td{border-bottom:1px solid var(--line2);padding:6px 8px;vertical-align:top;line-height:1.6}
+.imp td.n{white-space:nowrap;font-weight:600;width:96px}.imp td.s{white-space:nowrap;width:86px}
+.imp .st{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:9px}
+.cw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:10px}
+.cw div{font-size:13px;line-height:1.7;padding:9px 12px;border-radius:8px;background:#f5f8f8;color:var(--ink2)}
+.cw div.rk{background:var(--red-s);color:#7d241f}
+.cw b{display:block;font-size:11.5px;letter-spacing:.06em;margin-bottom:2px}
+.core .mx{margin:10px 0 2px;display:flex;flex-wrap:wrap;gap:6px}.core .mx .chip{cursor:default}
+.core .src{font-size:12px;color:var(--mut);margin-top:10px}.core .src a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+.core .old{display:none}
+/* 条目一览 */
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.li{display:flex;gap:10px;align-items:flex-start;padding:10px 13px;border-radius:10px;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.li:hover{border-color:var(--teal);text-decoration:none}
+.li .sx{font-family:var(--mono);font-size:11px;color:var(--teal);background:var(--teal-s);border-radius:4px;padding:1px 6px;flex:none;margin-top:2px}
+.li .tt{font-size:13px;line-height:1.55}.li .tt small{display:block;color:var(--mut);font-size:11.5px;margin-top:2px}
+/* ---------- 正文条目 ---------- */
+.anchor{display:block;position:relative;top:-14px;visibility:hidden}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px 14px;margin:0 0 14px;transition:box-shadow .3s,border-color .3s}
+.item.flash{border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,107,102,.18)}
+.item .ih{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.item .rk{font-family:var(--mono);font-weight:700;font-size:12px;color:#fff;background:var(--teal);border-radius:5px;padding:1px 7px}
+.item .tg{font-size:12px;color:var(--teal2);background:var(--teal-s);border-radius:10px;padding:1px 9px}
+.item .age{font-size:11.5px;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:0 8px}
+.item .age.new{color:var(--red);border-color:#efc9c5}
+.item h3{font-size:16px;line-height:1.6;margin:9px 0 10px}
+.item .vd{background:#f4f9f8;border:1px solid #cfe3e0;border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:0 0 12px}
+.item .vd p{margin:3px 0;font-size:13.5px;line-height:1.75}.item .vd p.c{font-weight:600;color:var(--ink)}
+.item .vd p.rk2{color:#8a2721;background:var(--red-s);border-radius:5px;padding:4px 9px;margin:6px 0}
+.item .vd p.x{font-size:13px;color:var(--ink2)}
+.item .fv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.item .blk{margin:0}.item .kicker{font-size:11.5px;font-weight:700;color:var(--teal);letter-spacing:.08em;margin-bottom:3px}
+.item .blk ul{margin:0;padding-left:18px}.item .blk li{font-size:13.5px;line-height:1.8;color:var(--ink2);margin:0 0 5px}
+.item .mx{margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;border-radius:10px;padding:1px 9px;background:#eef2f3;color:var(--ink2)}
+.chip b{margin-right:4px}.chip.p1,.chip.p2{background:var(--red-s);color:var(--red)}.chip.m1,.chip.m2{background:var(--grn-s);color:var(--grn)}
+.item .srcs{font-size:12px;color:var(--mut);border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+.item .srcs b{margin-right:8px;color:var(--ink2)}.item .srcs a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+/* ---------- 行情与日历 ---------- */
+.panel h4{font-size:14px;margin:18px 0 8px;color:var(--ink)}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 6px}
+.tw table{width:100%;border-collapse:collapse;font-size:13px}
+.tw th{font-size:11.5px;color:var(--mut);font-weight:600;text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tw th:first-child{text-align:left}
+.tw td{padding:8px 10px;border-bottom:1px solid var(--line2);font-variant-numeric:tabular-nums}
+.tw tr:last-child td{border-bottom:0}
+.tw td.num{text-align:right}.tw td.nm{font-weight:600;white-space:nowrap}.tw .cd{font-family:var(--mono);font-size:10.5px;color:var(--mut);margin-left:6px;font-weight:400}
+.tw td.up{color:var(--red)}.tw td.dn{color:var(--grn)}
+.tw .sub{font-size:12px;color:var(--mut)}
+.mk2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.panel p.sub,.panel .anncard p{font-size:13px;color:var(--ink2)}
+.anncard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.anncard .rest{display:none}
+.usbar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.usc{background:#fff;border:1px solid var(--line);border-radius:9px;padding:6px 12px;font-size:13px;display:flex;gap:8px}.usc .n{color:var(--ink2)}.usc .v{font-weight:600;font-variant-numeric:tabular-nums}.usc .v.up{color:var(--red)}.usc .v.dn{color:var(--grn)}
+.panel .hint .chip{font-size:11px}
+footer{font-size:12px;color:var(--mut);margin-top:26px;padding-top:12px;border-top:1px solid var(--line)}
+/* ---------- 窄屏 ---------- */
+@media(max-width:1480px){.bd .cd{display:none}.bd .px{font-size:12px}}
+@media(max-width:1180px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}.mk2{grid-template-columns:1fr}}
+@media(max-width:900px){
+ .app{grid-template-columns:1fr}
+ .side{position:sticky;top:0;z-index:5;height:auto;max-width:100vw;flex-direction:row;align-items:center;gap:8px;padding:8px 12px;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}
+ .brand{border:0;margin:0;padding:0}.brand div{display:none}.grp,.side .foot,.nav .subs,.nav a .ct{display:none!important}
+ .nav{display:flex;gap:4px}.nav a{white-space:nowrap;padding:6px 10px}
+ .main{padding:16px 16px 30px}.imp td.n{width:auto}.imp td.s{width:auto}.imp{font-size:12.5px}.top h1{font-size:19px}.core .g2,.cw,.item .fv,.list{grid-template-columns:1fr}.core{padding:16px}.item{padding:14px 15px}
+ .top .meta{text-align:left}.anchor{top:-64px}.core{scroll-margin-top:64px}
 }
-</style></head><body><div class="wrap">
-<div class="masthead">
-  <div class="eyebrow">Daily Tracking · Humanoid Robotics Supply Chain</div>
-  <h1>机器人产业链每日跟踪<span class="ed">早间版 · 订正版</span><span>核心跟踪：特斯拉链 ｜ 宇树科技链 ｜ 技术路线迭代 ｜ 公司与产业链进展 ｜ 地缘政治与宏观</span></h1>
-  <div class="meta">
-    <span>报告日 <b>2026-12-03</b></span>
-    <span>覆盖窗口 <b>12月2日 16:30 至 12月3日 08:15（北京时间）</b></span>
-    <span>研究截止 <b>北京时间12月3日 08:15</b></span>
-    
-  </div>
-</div>
-<nav class="toc"><a href="#s1">01 核心结论</a><a href="#s2">02 技术路线迭代</a><a href="#s3">03 公司与产业链进展</a><a href="#s4">04 地缘政治与宏观</a><a href="#s5">05 其他动态</a><a href="#s6">06 日历</a></nav>
-<h2 id="s1"><span class="num">§ 01</span>核心结论</h2><p class="hint">按重要性排序，详见对应章节。</p><div class="bl"><div class="blr"><span class="n">01</span><div class="bd"><div class="t">工信部12月2日公示9项人形机器人强制性国家标准立项，覆盖电气与机械安全、电磁兼容、伦理、数据记录和整机管理，制定周期18个月。</div><div class="s">公示期12月3日至9日。优必选、智元、宇树和北京人形机器人创新中心在起草单位之列；强制性标准发布实施后是产品上市销售的硬门槛。</div><div class="s">来源：<a href="https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2026/art_e6808e5ec55a46578b6992e7836c4e78.html" target="_blank" rel="noopener">工信部科技司公示（12月2日）</a> · <a href="https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b832f7923a304758a897f33b2128c9f4.pdf" target="_blank" rel="noopener">公示附件：强制性国家标准制修订计划</a></div></div><span class="k">地缘政治与宏观</span></div><div class="blr"><span class="n">02</span><div class="bd"><div class="t">谐波减速器供给偏紧：哈默纳科北美工厂满产、日本工厂承接溢出订单，美国产能年底起扩50%；渠道调研称独立谐波交期已拉长至16至22周。</div><div class="s">哈默纳科上半年订单同比增70.7%，上调全年营业利润指引至102亿日元。公司8月口径交期仍在3至4个月常规区间，16至22周为单一渠道调研说法（用户提供线索）。</div><div class="s">来源：<a href="https://finance.biggo.com/news/JP_6324.T_2026-08-07" target="_blank" rel="noopener">哈默纳科8月7日业绩说明会（BigGo 整理）</a> · <a href="https://www.media-ir.com/news/?p=187986" target="_blank" rel="noopener">日本インタビュ新聞（哈默纳科11月11日中期决算）</a> · <a href="https://x.com/GoingBallistic5/status/2124679318445986215" target="_blank" rel="noopener">Scott Walter 渠道调研（X，11月23日）</a></div></div><span class="k">公司与产业链</span></div><div class="blr"><span class="n">03</span><div class="bd"><div class="t">星动纪元在中国邮政的投用进入数十台级：杭州邮区中心45台人形机器人做包裹供件，广东铺到8个城市的11个邮政枢纽。</div><div class="s">来自公司11月两份新闻稿，本期核到原件后补录。杭州项目仍属测试，峰值约每小时1200件，未披露合同金额。</div><div class="s">来源：<a href="https://en.prnasia.com/releases/apac/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-558244.shtml" target="_blank" rel="noopener">星动纪元新闻稿（美通社，11月26日）</a> · <a href="https://en.prnasia.com/releases/apac/robotera-expands-humanoid-robot-deployment-across-china-post-s-guangdong-network-reaching-eight-cities-province-wide-556752.shtml" target="_blank" rel="noopener">星动纪元新闻稿（美通社，11月17日）</a></div></div><span class="k">公司与产业链</span></div><div class="blr"><span class="n">04</span><div class="bd"><div class="t">英伟达黄仁勋12月1日在美国国会作证时承认部分芯片流入中国，12月3日将出席参议院公开听证，美国对华芯片管制转向追查执法。</div><div class="s">英伟达12月2日收跌3.00%，费城半导体指数跌2.59%。Jetson 等端侧算力对华出口仍在讨论阶段，放宽的可能性下降。</div><div class="s">来源：<a href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/" target="_blank" rel="noopener">TechCrunch（12月2日）</a> · <a href="https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/" target="_blank" rel="noopener">Fortune（12月2日）</a> · <a href="https://en.sedaily.com/world/2026/12/03/nvidia-falls-3-percent-on-jensen-huang-hearing-dow-rises" target="_blank" rel="noopener">首尔经济日报（12月3日）</a></div></div><span class="k">地缘政治与宏观</span></div><div class="blr"><span class="n">05</span><div class="bd"><div class="t">具身训练数据出现两条降本路径：英伟达 GR00T 2 每项新任务5次示范达95%，Einsia 联合六校开源1.08万个由真实视频自动重建的强化学习环境。</div><div class="s">前者代码12月开放，后者环境与模型已开源；两者都是自报结果，尚无第三方复现。共性是把新任务的数据成本从大量采集降到少量示范或自动生成。</div><div class="s">来源：<a href="https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/" target="_blank" rel="noopener">英伟达官方博客（12月1日）</a> · <a href="https://research.nvidia.com/labs/gear/gr00t-2" target="_blank" rel="noopener">英伟达 GEAR 实验室 GR00T 2 项目页</a> · <a href="https://arxiv.org/html/2611.31002" target="_blank" rel="noopener">RoboUniverse-10K 论文（arXiv 2611.31002）</a></div></div><span class="k">技术路线迭代</span></div></div><h2 id="s2"><span class="num">§ 02</span>技术路线迭代</h2><p class="hint">零部件路线、整机路线、物理AI（大脑）、运动控制（小脑）、灵巧手、电子皮肤。区分研究发布、样机、量产导入。</p>
-<article class="item">
-  <div class="ih"><span class="rk">1</span><span class="tg">智能化进展 · 物理AI</span>
-    <span class="age new">本期新增</span></div>
-  <h3>英伟达披露 GR00T 2 小样本适配结果：每项新任务5次示范，50项任务平均成功率95%</h3>
-  <div class="blk"><div class="kicker">事实</div><ul><li>英伟达副总裁 Rev Lebaredian 12月1日在华盛顿 GTC 演讲：开放模型 GR00T 2 在5次示范后任务成功率达95%；同场公布导航模型 Alpamayo 2 Edge、通过德国莱茵 TÜV 安全认证的机器人芯片 IGX Thor，以及与 Agile Robots 合作的研究型人形机器人 Agile ONE SN（2027年初推出）。</li><li>GEAR 实验室项目页的测试条件：双臂加两只 Sharpa 灵巧手，50项该机器人未见过的任务。零样本成功率40%，每项1次示范71%，每项5次示范（不到3分钟机器人数据）并在单张 RTX 5090 显卡上微调30分钟后达到95%，其中37项每次试验都成功。</li><li>预训练数据：人类视频约40.3万小时，手持夹爪数据约1.02万小时，机器人遥操作数据约2.35万小时。</li><li>端侧运行：精简版 GR00T 2 Turbo 在宇树 G1 上用 Jetson Thor 运行，单次推理124毫秒。</li><li>项目页写明代码12月开放。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li><b>直接对应“换场景要重新训练”的瓶颈。</b>宇树王兴兴11月30日把泛化不足列为大规模推广的核心障碍。小样本适配如果成立，每个新任务的部署投入从大量采集数据降到几分钟示范加半小时微调。</li><li><b>数据结构偏向人类视频。</b>预训练中人类视频时长约为机器人遥操作数据的17倍，第一视角人类数据的采集需求随之上升。</li><li><b>仍是自报结果。</b>测试是自选的50项桌面操作任务，离工厂节拍和连续作业可靠性还有距离，要等代码开放后的第三方复现。</li></ul></div>
-  <div class="vd"><div class="kicker">结论与验证点</div><p class="c">结论：小样本适配是缩短部署时间表的关键能力，英伟达给出了目前最具体的自报数据，是否成立看12月代码开放后的第三方复现。</p>
-    <div class="imp"><b>对标的的影响</b><ul><li>宇树科技：G1 是 GR00T 2 的端侧验证机型，科研与开发者需求方向偏正面；该方案依赖 Jetson，受美国端侧算力出口讨论影响。</li><li>创维数字：预训练以人类视频为主，第一视角数据采集设备的需求方向偏正面，不是订单证据。</li></ul></div>
-    <p class="x"><b>下一验证点：</b>12月代码开放与第三方复现结果；国内整机厂是否采用 GR00T 2；人类视频数据采集的招标与订单。</p></div>
-  <div class="ten"><div class="mx"><span class="chip n0 allneu"><b>十一家核心标的</b>均为中性</span></div></div>
-  <div class="srcs"><b>来源</b><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/" target="_blank" rel="noopener">英伟达官方博客（12月1日）</a> · <a href="https://research.nvidia.com/labs/gear/gr00t-2" target="_blank" rel="noopener">英伟达 GEAR 实验室 GR00T 2 项目页</a></div>
+@media(max-width:560px){.board{grid-template-columns:1fr}.bd .r1{flex-wrap:wrap}.hero{padding:13px 15px}.hero h2{font-size:16.5px}.hero .pts{grid-template-columns:1fr}}
+@media print{.side{display:none}.app{display:block}body.tabs .panel{display:block!important}.core,.item{break-inside:avoid}}
+.bd .nt{-webkit-line-clamp:2}
+.item .vd ul.ip{margin:4px 0 2px;padding-left:18px}.item .vd ul.ip li{font-size:13.5px;line-height:1.7;margin:1px 0;color:var(--ink2)}
+.item .vd .ipk{font-size:12px;font-weight:700;color:var(--teal);margin-top:6px}
+.bf{display:grid;gap:8px}.bfi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:13.5px;line-height:1.75;color:var(--ink2)}
+.bfi b.w{color:var(--ink);margin-right:8px}.bfi .bfn{display:block;color:var(--teal2);font-weight:600;font-size:13px;margin-top:2px}.bfi .bfs{font-size:12px;color:var(--mut)}.bfi .bfs a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+.bfi .bfr{font-size:11px;background:var(--grn-s);color:var(--grn);border-radius:9px;padding:0 7px;margin-right:6px;font-weight:600}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:16px;text-align:center;color:var(--mut);font-size:13px}
+.legend{font-size:12px;color:var(--mut);margin-top:16px}
+</style></head><body><div class="app"><aside class="side"><div class="brand"><span class="lg">RB</span><div><b>机器人产业链每日跟踪</b><span>十一家核心标的 · 下午版</span></div></div><div class="grp">概览</div><div class="nav"><a href="#p-s01" data-p="p-s01"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>今日总览</a></div><div class="grp">正文</div><div class="nav"><a href="#p-s02" data-p="p-s02"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 4 6-8"/></svg>技术路线迭代<span class="ct">2</span></a><div class="subs" data-p="p-s02"><a href="#ev-robopser"><span class="d "></span>银河通用灵巧手转笔</a><a href="#ev-xiaomi-u1"><span class="d "></span>小米开源数据生成模型</a></div><a href="#p-s03" data-p="p-s03"><svg viewBox="0 0 24 24"><path d="M3 21V7l9-4 9 4v14M9 21v-6h6v6"/></svg>公司与产业链进展<span class="ct">1</span></a><div class="subs" data-p="p-s03"><a href="#ev-xpeng-iron"><span class="d "></span>小鹏 IRON 定价与量产</a></div><a href="#p-s04" data-p="p-s04"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg>地缘政治与宏观<span class="ct">2</span></a><div class="subs" data-p="p-s04"><a href="#ev-nvda-hearing"><span class="d m"></span>英伟达听证与芯片法案</a><a href="#ev-bj-data-plan"><span class="d "></span>北京具身数据训练场</a></div></div><div class="grp">参考</div><div class="nav"><a href="#p-s05" data-p="p-s05"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>其他动态<span class="ct">1</span></a><a href="#p-s06" data-p="p-s06"><svg viewBox="0 0 24 24"><path d="M4 5h16v16H4zM4 9h16M9 3v4M15 3v4"/></svg>关键事件日历</a></div><div class="foot">报告日 <b>2026-12-03</b><br>研究截止 <b>北京时间12月3日 16:30</b><br>行情 A股为12月3日收盘；港股为12月3日收盘（时间戳16:08）；美股为12月2日收盘<br>上一期：<a href="20261203_早间版_机器人产业链每日跟踪.html">12月3日早间版</a></div></aside><main class="main"><div class="top"><div><div class="crumb">机器人产业链每日跟踪 / 2026-12-03</div><h1>机器人产业链每日跟踪 · 下午版</h1></div><div class="meta">研究截止 <b>北京时间12月3日 16:30</b><br>覆盖窗口 12月3日 08:15 至 16:30（北京时间）</div></div><section class="panel" id="p-s01"><div class="ov"><div class="hero"><div class="k">本期核心要闻概况</div><h2>小鹏 IRON 定价超30万元、明年1月硬件量产；银河通用与小米发布灵巧操作和数据生成新成果，机器人板块普跌</h2><ul class="pts"><li><a href="#core-1"><span class="i">01</span><span class="t">小鹏 IRON 定价超30万元，明年1月硬件量产</span></a></li><li><a href="#core-2"><span class="i">02</span><span class="t">银河通用灵巧手转笔500次真机成功率98%</span></a></li><li><a href="#core-3"><span class="i">03</span><span class="t">小米开源多视角生成编辑模型，少样本成功率大升</span></a></li><li><a href="#core-4"><span class="i">04</span><span class="t">黄仁勋今晚参院公开听证，书面证词未提端侧芯片</span></a></li><li><a href="#core-5"><span class="i">05</span><span class="t">北京提出建国家级人形机器人数据训练场</span></a></li></ul><p class="rt">评级：宇树科技负面（出口管制适用口径未澄清，端侧算力管制仍在讨论）；其余十家当日没有公司层面的新增，评级为中性。</p></div></div><div class="secttl"><h3>十一家研判看板</h3><span>整机在前、零部件居中、数据采集在后；红为正面、绿为负面</span></div><div class="board"><div class="card bd s0"><div class="r1"><span><span class="nm">特斯拉</span><span class="cd">TSLA.O</span></span><span class="px">424.59美元，+0.03%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="股东大会北京时间12月4日05:00，看周产量与对外交付">股东大会北京时间12月4日05:00，看周产量与对外交付</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">Figure AI</span><span class="cd">未上市</span></span><span class="px">未上市</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="当日无新增">当日无新增</div></div></div><div class="card bd s-1"><div class="r1"><span><span class="nm">宇树科技</span><span class="cd">688836.SH</span></span><span class="px">745.00元，-2.15%</span></div><div class="r2"><span class="st m1">负面</span><div class="nt" title="商务部发布会未谈63号公告，影响评估公告仍未发布">商务部发布会未谈63号公告，影响评估公告仍未发布</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">优必选</span><span class="cd">9880.HK</span></span><span class="px">63.00港元，-2.33%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="披露易12月1日至3日没有公告">披露易12月1日至3日没有公告</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">三花智控</span><span class="cd">002050.SZ</span></span><span class="px">34.09元，-2.35%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="当日无公司消息，随板块回调">当日无公司消息，随板块回调</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">拓普集团</span><span class="cd">601689.SH</span></span><span class="px">50.15元，-3.89%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="当日无公司消息，随板块回调">当日无公司消息，随板块回调</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">绿的谐波</span><span class="cd">688017.SH</span></span><span class="px">287.90元，-2.64%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="当日无公司消息，随板块回调">当日无公司消息，随板块回调</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">恒立液压</span><span class="cd">601100.SH</span></span><span class="px">96.63元，-0.39%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="当日无公司消息">当日无公司消息</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">五洲新春</span><span class="cd">603667.SH</span></span><span class="px">53.22元，-3.06%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="当日无公司消息，随板块回调">当日无公司消息，随板块回调</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">双环传动</span><span class="cd">002472.SZ</span></span><span class="px">40.14元，-2.71%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="当日无公司消息，随板块回调">当日无公司消息，随板块回调</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">创维数字</span><span class="cd">000810.SZ</span></span><span class="px">9.97元，-2.35%</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="北京提出建人形机器人数据训练场，利于采集设备需求">北京提出建人形机器人数据训练场，利于采集设备需求</div></div></div></div><div class="secttl cl"><h2><span class="num">§ 01</span>核心结论</h2><span>按重要性排序；每条可跳到正文</span></div><section class="card core" id="core-1"><div class="ch"><span class="no">01</span><span class="tg">公司与产业链 · 整机商业化</span><span class="gos"><a class="go" href="#ev-xpeng-iron">查看正文 §03-1 →</a></span></div><h3>小鹏汽车董事长何小鹏称人形机器人 IRON 售价超过30万元、利润率约50%，约98%供给外部商业伙伴，2027年1月进入硬件量产。</h3><div class="g2"><div><div class="kk">发生了什么</div><p>何小鹏在广州车展期间接受媒体采访时称：IRON 国内售价将超过30万元（约4.5万美元），利润率可能在50%左右，接近汽车业务的4倍；按目前生产计划约98%的机器人供外部商业伙伴，首批用于门店导购和博物馆导览，工业应用靠后；2027年1月硬件量产、二季度正式发布的时间表没有变化。副董事长顾宏地称 IRON 优先在内部场景部署，2027年下半年对外销售。</p></div><div><div class="kk">我们的判断</div><p>这是国内车企首次给出人形机器人的定价和利润率口径，属管理层说法，没有订单、产量和成本数据支撑。30万元以上的定价对应商业服务场景，先做导购导览，说明工业作业能力还不足以支撑销售。“98%供外部”与“先内部部署、下半年对外销售”两种说法并存，对外交付的起点应以2027年二季度发布后的实际订单为准。</p></div></div><div class="cw"><div><b>下一验证点</b>2027年1月硬件量产是否如期；二季度发布时的订单、客户与供应商披露。</div><div class="rk"><b>风险与反向条件</b>定价和利润率是量产前的口径，未经成本数据验证；首批场景以导购导览为主，展示性质较强，缺少连续作业和复购数据。</div></div><div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div><div class="src">来源：<a href="https://www.ithome.com/1/036/263.htm" target="_blank" rel="noopener">IT之家转财联社（12月3日14:54）</a> · <a href="https://k.sina.cn/article_5952915705_162d248f906703uhkz.html" target="_blank" rel="noopener">每日经济新闻（新浪转载，12月3日15:23）</a> · <a href="https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/" target="_blank" rel="noopener">CnEVPost 转引证券时报（12月3日15:20）</a></div></section><section class="card core" id="core-2"><div class="ch"><span class="no">02</span><span class="tg">技术路线迭代 · 灵巧操作</span><span class="gos"><a class="go" href="#ev-robopser">查看正文 §02-1 →</a></span></div><h3>银河通用发布灵巧操作技术 RoboPSer：十项转笔任务500次真机试验平均成功率98%，只用手部本体反馈，不依赖触觉和外部观测。</h3><div class="g2"><div><div class="kk">发生了什么</div><p>银河通用12月3日发布 RoboPSer，成果来自其首席科学家、清华大学交叉信息研究院助理教授弋力团队。十项转笔任务各做50次真机试验，平均成功率98%，六项50次全部成功；六项高动态任务笔轴角速度为每秒266至558度。执行时只用手部自身状态反馈。另用四指连续翻转矩形板134圈，30多分钟无人工干预。公司没有公布论文、灵巧手型号和产品化计划。</p></div><div><div class="kk">我们的判断</div><p>转笔是检验仿真到真机迁移的高难度任务，不靠触觉传感器做到高成功率，说明灵巧操作的控制算法在进步，方向上降低了对高成本触觉方案的依赖。但这是公司自报的实验室演示，任务离工厂装配和分拣较远，没有论文和第三方复现，目前不构成缩短量产和部署时间表的证据。</p></div></div><div class="cw"><div><b>下一验证点</b>论文与代码是否公开；同一方法在装配、插拔等接触任务上的结果；银河通用量产机型是否搭载。</div><div class="rk"><b>风险与反向条件</b>结果为公司自报；若无触觉路线在装配类任务上得到复现，触觉传感器和电子皮肤的单机用量预期可能下修。</div></div><div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div><div class="src">来源：<a href="http://news.10jqka.com.cn/20261203/c682488625.shtml" target="_blank" rel="noopener">IT之家（同花顺转载，12月3日10:09）</a> · <a href="https://k.sina.cn/article_5952915705_162d248f906703uhhp.html" target="_blank" rel="noopener">机器之心（新浪转载，12月3日14:34）</a></div></section><section class="card core" id="core-3"><div class="ch"><span class="no">03</span><span class="tg">技术路线迭代 · 物理AI数据</span><span class="gos"><a class="go" href="#ev-xiaomi-u1">查看正文 §02-2 →</a></span></div><h3>小米开源具身多视角生成与编辑模型 Xiaomi-Robotics-U1：用合成数据扩充后，五项真机任务在未见环境的平均成功率由11.1%升至82.2%。</h3><div class="g2"><div><div class="kk">发生了什么</div><p>小米12月1日提交论文、12月2日对外发布 Xiaomi-Robotics-U1，模型参数量340亿，代码与权重已公开。模型可按机器人状态生成头部与双腕的多视角画面，并按指令对场景做替换、增删和移动。五项真机任务每项只有1至8小时示范数据，未见环境平均成功率由11.1%升至82.2%；仿真评测12项任务的分布外成功率由4.4%升至16.3%。</p></div><div><div class="kk">我们的判断</div><p>这与英伟达 GR00T 2、RoboUniverse-10K 是同一方向：用生成和编辑扩充少量真机数据，减少每个新场景的采集量，近两周已有三条降低真机数据依赖的开源路线。对部署的含义是新场景适配周期缩短。结果为自报，真机试验共120次，仿真中的提升幅度明显小于真机，论文未说明用于人形整机。</p></div></div><div class="cw"><div><b>下一验证点</b>第三方复现；国内整机厂是否采用并披露场景适配周期。</div><div class="rk"><b>风险与反向条件</b>真机样本少、仿真提升有限；若合成数据路线成立，遥操作采集设备和数据采集中心的单任务需求可能低于预期。</div></div><div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div><div class="src">来源：<a href="https://arxiv.org/abs/2612.01730" target="_blank" rel="noopener">arXiv 2612.01730（12月1日提交）</a> · <a href="https://www.ithome.com/1/035/837.htm" target="_blank" rel="noopener">IT之家（12月2日18:10）</a></div></section><section class="card core" id="core-4"><div class="ch"><span class="no">04</span><span class="tg">地缘政治与宏观 · 出口管制</span><span class="gos"><a class="go" href="#ev-nvda-hearing">查看正文 §04-1 →</a></span></div><h3>黄仁勋北京时间12月3日23:00出席美国参议院公开听证，书面证词称英伟达已增设合规岗位和芯片追踪工具；两项芯片管制法案待审，两党议员希望年底前推进。</h3><div class="g2"><div><div class="kk">发生了什么</div><p>提前公布的书面陈述列出合规措施：新设首席合规官、董事会层面的国家安全与出口管制监督委员会，推出追踪芯片去向的工具；称当时不认为 Megaspeed 向中国转移芯片，承诺继续调查。美联社称《芯片安全法案》和《AI Overwatch 法案》两项法案待审，两党议员希望年底前行动。中国方面，商务部12月3日例行发布会只谈入世25周年和境外安全管理指南，没有涉及腿式机器人出口管制；外交部称对美国芯片出口管制的立场一贯。</p></div><div><div class="kk">我们的判断</div><p>英伟达用自设合规体系回应国会，意在避免立法强制加装定位和追踪功能；法案若在年底前推进，管制由企业自律转为法定义务，放宽对华出口的空间继续收窄。书面证词和报道均未涉及 Jetson 等端侧芯片，端侧算力仍在讨论阶段。中方63号公告本周没有新的官方口径，12月29日生效前企业只能按公告文本自行评估。</p></div></div><div class="cw"><div><b>下一验证点</b>听证问答是否涉及端侧芯片和机器人；两项法案的审议日程；商务部下一次例行发布会。</div><div class="rk"><b>风险与反向条件</b>法案若把追踪和许可要求扩展到端侧模组，使用 Jetson 的开发者机型供应受限；63号公告适用口径不明，宇树科技出口业务的不确定性延续。</div></div><div class="mx"><span class="chip m1"><b>宇树科技</b>负面</span><span class="chip n0">其余10家中性</span></div><div class="src">来源：<a href="https://www.yahoo.com/news/politics/articles/read-nvidia-ceo-jensen-huangs-021524870.html" target="_blank" rel="noopener">CBS News 书面证词报道（雅虎转载，12月3日）</a> · <a href="https://www.wsls.com/business/2026/12/03/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill/" target="_blank" rel="noopener">美联社（WSLS 转载，12月3日）</a> · <a href="http://news.10jqka.com.cn/20261203/c682500823.shtml" target="_blank" rel="noopener">商务部12月3日例行新闻发布会（同花顺转载商务部网站）</a> · <a href="https://k.sina.cn/article_5952915720_162d249080670586ne.html" target="_blank" rel="noopener">外交部12月3日例行记者会（新浪转央视新闻）</a></div></section><section class="card core" id="core-5"><div class="ch"><span class="no">05</span><span class="tg">地缘政治与宏观 · 产业政策</span><span class="gos"><a class="go" href="#ev-bj-data-plan">查看正文 §04-2 →</a></span></div><h3>北京市经信局12月2日印发高精尖产业数据行动计划，具身智能领域提出打造国家级人形机器人数据训练场和具身数据开源平台。</h3><div class="g2"><div><div class="kk">发生了什么</div><p>《北京市高精尖产业数据高质量发展行动计划（2026—2028年）》共14项措施，目标到2028年建成200个高质量数据集、服务100个行业模型和智能体、落地100个应用场景、培育50家数据智能企业。具身智能是七个重点领域之一，要求建设运动轨迹、触觉信息、操作序列等数据集，打造国家级人形机器人数据训练场和具身数据开源平台。具身部分没有单列量化指标和资金安排。</p></div><div><div class="kk">我们的判断</div><p>文件把此前的计划口径落为正式印发，政策阶段由讨论进到已公布。训练场和开源平台对应数据采集设备、遥操作与第一视角采集、标注服务的政府端需求，与国家数据局启动的具身数据国家标准相衔接。文件没有预算和招标信息，对设备厂商是需求方向的确认，订单要等训练场招标。</p></div></div><div class="cw"><div><b>下一验证点</b>训练场的承建主体与招标公告；具身数据国家标准立项清单。</div><div class="rk"><b>风险与反向条件</b>文件没有资金和量化指标，落地节奏取决于财政安排；训练场若以开源数据为主，会压低商业数据采集服务的价格。</div></div><div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div><div class="src">来源：<a href="https://tech.qianlong.com/2026/1203/8758734.shtml" target="_blank" rel="noopener">北京商报（千龙网转载，12月3日13:22）</a> · <a href="https://www.cfi.net.cn/p20261203000172.html" target="_blank" rel="noopener">财联社（中财网转载，12月3日08:41）</a></div></section><div class="secttl"><h3>本期全部条目</h3><span>点击跳转到正文</span></div><div class="list"><a class="li" href="#ev-robopser"><span class="sx">§02-1</span><span class="tt">银河通用灵巧手转笔<small>灵巧操作 · 运动控制（小脑） · 本期新增</small></span></a><a class="li" href="#ev-xiaomi-u1"><span class="sx">§02-2</span><span class="tt">小米开源数据生成模型<small>物理AI · 数据路线 · 本期新增</small></span></a><a class="li" href="#ev-xpeng-iron"><span class="sx">§03-1</span><span class="tt">小鹏 IRON 定价与量产<small>整机 · 定价与量产时间表 · 本期新增</small></span></a><a class="li" href="#ev-nvda-hearing"><span class="sx">§04-1</span><span class="tt">英伟达听证与芯片法案<small>美国出口管制 · 芯片 · 立法 · 存量主线 · 本期更新</small></span></a><a class="li" href="#ev-bj-data-plan"><span class="sx">§04-2</span><span class="tt">北京具身数据训练场<small>中国产业政策 · 具身数据 · 本期新增</small></span></a></div></section><section class="panel" id="p-s02"><h2><span class="num">§ 02</span>技术路线迭代</h2><p class="hint">零部件路线、整机路线、物理AI（大脑）、运动控制（小脑）、灵巧手、电子皮肤：区分研究发布、样机、量产导入，判断是否缩短量产和部署时间表。</p>
+<span class="anchor" id="ev-robopser"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">灵巧操作 · 运动控制（小脑）</span><span class="age new">本期新增</span></div>
+  <h3>银河通用发布灵巧操作技术 RoboPSer：十项转笔任务500次真机试验平均成功率98%，不依赖触觉和外部观测</h3>
+  <div class="vd"><p class="c"><b>研判：</b>灵巧操作控制算法有实质进步，但属公司自报的实验室演示，目前不构成缩短量产和部署时间表的证据。</p><div class="ipk">对标的的影响</div><ul class="ip"><li>触觉传感器与电子皮肤厂商（汉威科技、福莱新材等）：无触觉路线若在装配类任务上复现，单机用量预期面临下修压力。</li><li>灵巧手厂商（兆威机电、鸣志电器、江苏雷利等）：算法成熟度提高利于灵巧手从演示走向应用，需看到整机厂搭载。</li></ul><p class="rk2"><b>风险提示：</b>结果为公司自报；若无触觉路线得到复现，触觉传感器和电子皮肤的单机用量预期可能下修。</p><p class="x"><b>下一验证点：</b>论文与代码是否公开；装配、插拔等接触任务上的结果；量产机型是否搭载。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>银河通用12月3日发布 RoboPSer，成果来自其首席科学家、清华大学交叉信息研究院助理教授弋力团队，在多种灵巧手平台上验证。</li><li>十项转笔任务各做50次真机试验，共500次，平均成功率98%；六项50次全部成功，九项在96%及以上，全部超过90%。</li><li>六项高动态任务的笔轴角速度为每秒266至558度，团队称较此前公开研究视频估算的转速快近3倍；部分动作可连续运行20至30分钟。</li><li>执行时只依靠手部自身状态反馈，不使用外部物体位置观测，也不依赖触觉反馈。</li><li>扩展实验：四指控制15×10×2厘米矩形板连续翻转134圈，单次运行超过30分钟，无人工干预和中途重置。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>算法进步降低对触觉硬件的依赖。</b>高速手内操作只用本体反馈即可稳定完成，说明仿真到真机的迁移能力在提高，方向上减少对高成本触觉传感器的依赖。</li><li><b>离工厂作业还有距离。</b>转笔是无负载、单一物体的动态任务；装配、插拔和分拣需要力控和接触判断，本次没有相应数据。</li><li><b>证据等级是公司自报。</b>没有论文、硬件型号和第三方复现，也没有搭载到量产机型的计划，属研究发布阶段。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="http://news.10jqka.com.cn/20261203/c682488625.shtml" target="_blank" rel="noopener">IT之家（同花顺转载，12月3日10:09）</a> · <a href="https://k.sina.cn/article_5952915705_162d248f906703uhhp.html" target="_blank" rel="noopener">机器之心（新浪转载，12月3日14:34）</a></div>
 </article>
-<article class="item">
-  <div class="ih"><span class="rk">2</span><span class="tg">智能化进展 · 训练环境</span>
-    <span class="age ">本期补录（用户提供线索）</span></div>
-  <h3>Einsia AI 联合清华、北大等六校开源 RoboUniverse-10K：10807个由真实视频自动重建的具身强化学习环境</h3>
-  <div class="blk"><div class="kicker">事实</div><ul><li>Einsia AI 11月25日发布、论文11月24日：联合清华大学、北京大学、UIUC、香港大学、伦敦大学学院、北卡罗来纳大学教堂山分校，开源10807个带物理属性的交互环境，其中训练任务10307个、留出评测任务500个；单臂 Franka 任务4132个，双臂 AgileX 任务6675个，规模约为 RoboCasa365 的30倍。</li><li>生产链路：从 DROID、BridgeData V2、RoboMIND2 等真实机器人操作视频出发，用分割与深度估计模型自动重建场景，在英伟达 Isaac Sim 中由编码智能体生成场景、参考控制器和成功判定器，再由独立质检智能体审核，打包成可训练的强化学习任务。</li><li>评测：500项留出任务上测了11个模型，最高 GPT-6.2 Astra 为85.8%，开源模型最高10.0%；约80%的失败发生在接触物体之后，抓取类任务明显难于非抓取类。</li><li>训练效果：用约1.7万条交互轨迹、约1500个 H100 GPU 小时微调 Qwen3.6-35B-A3B，总体成功率从0.8%升至21.2%，单臂从2.0%升至40.5%，双臂从0升至8.3%；在 LIBERO、RoboCasa、RoboTwin 2.0 上零样本完成部分任务，并在真实 Franka 机械臂上完成训练集外的画标志任务。</li><li>环境、模型和论文已在 GitHub、Hugging Face 开源。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li><b>解决的是“训练环境”的规模化生产。</b>此前公开的同类环境集以人工搭建为主，规模在数百个任务量级（RoboCasa365 约为其三十分之一）；自动重建把真实视频变成可训练环境，环境数量第一次到万级，与英伟达 GR00T 2 的小样本适配同指向新任务的数据成本下降。</li><li><b>能力跃升有数据，但离量产机型还远。</b>微调后21.2%的成功率说明环境可用，但双臂仅8.3%、接触后失败占多数，测试平台是科研机械臂而非人形整机。论文中未见环境数量与能力关系的系统曲线。</li><li><b>对硬件的含义在数据侧。</b>真实视频是这条链路的原料，第一视角和机器人操作视频的采集需求随之上升。</li></ul></div>
-  <div class="vd"><div class="kicker">结论与验证点</div><p class="c">结论：具身训练从“采数据”向“自动造环境”延伸，方向上缩短新任务的部署准备时间，但目前在科研机械臂上验证，对量产时间表的影响需要看人形整机上的复现。</p>
-    <div class="imp"><b>对标的的影响</b><ul><li>创维数字：真实视频是自动重建环境的原料，第一视角数据采集设备的需求方向偏正面，不是订单证据。</li></ul></div>
-    <p class="x"><b>下一验证点：</b>第三方用 RoboUniverse 训练的结果；是否扩展到人形整机与灵巧手；整机厂或模型公司是否采用。</p></div>
-  <div class="ten"><div class="mx"><span class="chip n0 allneu"><b>十一家核心标的</b>均为中性</span></div></div>
-  <div class="srcs"><b>来源</b><a href="https://arxiv.org/html/2611.31002" target="_blank" rel="noopener">RoboUniverse-10K 论文（arXiv 2611.31002）</a> · <a href="https://www.prnewswire.com/news-releases/einsia-ai-open-source-robouniverse-10k-the-first-10k-scale-rl-environment-suite-for-agential-robotics-302950545.html" target="_blank" rel="noopener">Einsia AI 新闻稿（美通社，11月25日）</a></div>
-</article><h2 id="s3"><span class="num">§ 03</span>公司与产业链进展</h2><p class="hint">整机与零部件。区分公司披露与媒体报道；区分送样、定点、认证量产、批量订单、对外交付。</p>
-<article class="item">
-  <div class="ih"><span class="rk">1</span><span class="tg">零部件 · 精密减速器 · 产能</span>
-    <span class="age ">本期补录（用户提供线索）</span></div>
-  <h3>谐波减速器供给偏紧：哈默纳科北美满产、日本承接溢出订单并上调指引，渠道调研称独立谐波交期拉长至16至22周</h3>
-  <div class="blk"><div class="kicker">事实</div><ul><li>哈默纳科（6324.T）8月7日业绩说明会：北美工厂满负荷运转，部分产品转由日本工厂生产；日本安昙野工厂开工略高于正常班次；美国产能计划自年底起扩大50%；连续两个季度收到一家北美客户约12亿日元的 AI 机器人订单，预计一两年内还有一至两家客户进入量产。公司同时称交期约3至4个月，仍在常规区间。</li><li>11月11日中期决算：4至9月订单503.86亿日元，同比增70.7%；在手订单364.68亿日元，同比增77.6%；营业利润42.05亿日元。全年营业利润指引由85亿日元上调至102亿日元，营收指引由745亿日元上调至780亿日元。</li><li>渠道调研：美国人形机器人行业研究者 Scott Walter 11月23日称，访谈了谐波减速器厂商、机床厂和整机厂，一家谐波厂商称竞争对手报价交期16至22周，部分行业报告称齿轮组交期26周以上；制造柔轮的精密机床交期9个月以上。</li><li>国内：绿的谐波（688017.SH）2025年产量43.37万台、产能利用率67.76%；前三季度毛利率32.71%，较2021年下降19.81个百分点；“新一代精密传动装置”募投项目完工时间由2026年12月推迟至2028年12月。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li><b>紧张来自需求叠加，不只是人形机器人。</b>哈默纳科订单增长主要来自手术机器人、半导体设备和工业机器人，AI 机器人只是其中一块；人形机器人放量叠加在本已偏满的产能上，外售谐波的交期最先拉长。</li><li><b>公司口径与渠道口径有差距。</b>哈默纳科8月仍称交期3至4个月，16至22周是对外售市场的渠道说法，尚无公司或机构报告确认，需要看哈默纳科下次说明会和国内厂商的交期变化。</li><li><b>国产替代窗口打开，但国内龙头还没显示涨价。</b>国产谐波价格约为哈默纳科的四成，供给偏紧利于国产份额提升；绿的谐波毛利率仍在下行、产能利用率不足七成，扩产项目反而推迟，说明紧张尚未传导到国内价格。</li></ul></div>
-  <div class="vd"><div class="kicker">结论与验证点</div><p class="c">结论：谐波减速器出现供给偏紧的早期信号，哈默纳科满产和扩产属实，交期大幅拉长待确认；对国产谐波是份额机会，对依赖外购谐波的整机厂是产能约束。</p>
-    <div class="imp"><b>对标的的影响</b><ul><li>绿的谐波、双环传动：海外龙头满产利于国产份额提升，需要订单、交期或价格数据确认，暂不上调。</li><li>特斯拉：渠道调研称 Optimus 谐波主要依赖一家国内合格供应商，谐波供给可能限制爬坡速度；宇树以行星减速器为主，受影响较小。</li></ul></div><p class="risk"><b>风险提示：</b>若交期拉长属实，外购谐波的整机厂（含 Optimus）爬坡节奏可能受限；国产厂商扩产受精密磨床交期约束，难以快速补位。</p>
-    <p class="x"><b>下一验证点：</b>哈默纳科下一次季度说明会的交期与美国扩产进度；绿的谐波、双环传动的交期与价格变化；特斯拉股东大会对零部件约束的说明。</p></div>
-  <div class="ten"><div class="mx"><span class="chip n0 allneu"><b>十一家核心标的</b>均为中性</span></div></div>
-  <div class="srcs"><b>来源</b><a href="https://finance.biggo.com/news/JP_6324.T_2026-08-07" target="_blank" rel="noopener">哈默纳科8月7日业绩说明会（BigGo 整理）</a> · <a href="https://www.media-ir.com/news/?p=187986" target="_blank" rel="noopener">日本インタビュ新聞（哈默纳科11月11日中期决算）</a> · <a href="https://mekawire.com/ja/news/what-is-harmonic-drive-systems-strain-wave-gears-orders-up-56-percent-robots-surgical-chips-margin-rebound-explained-20261018" target="_blank" rel="noopener">MEKAWIRE（哈默纳科一季度订单结构）</a> · <a href="https://x.com/GoingBallistic5/status/2124679318445986215" target="_blank" rel="noopener">Scott Walter 渠道调研（X，11月23日）</a> · <a href="http://news.10jqka.com.cn/20261123/c682091324.shtml" target="_blank" rel="noopener">同花顺财经（绿的谐波，11月23日）</a></div>
+<span class="anchor" id="ev-xiaomi-u1"></span><article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">物理AI · 数据路线</span><span class="age new">本期新增</span></div>
+  <h3>小米开源具身多视角生成与编辑模型 Xiaomi-Robotics-U1：五项真机任务未见环境成功率由11.1%升至82.2%</h3>
+  <div class="vd"><p class="c"><b>研判：</b>合成数据扩充真机数据的路线再添一项开源成果，方向上缩短新场景适配周期，结果为自报、样本偏少。</p><div class="ipk">对标的的影响</div><ul class="ip"><li>创维数字：合成数据减少单任务真机采集量，对采集设备需求偏负面；预训练所需的第一视角视频仍在增长，净影响要看采集设备订单。</li></ul><p class="rk2"><b>风险提示：</b>真机样本少、仿真提升有限；若合成数据路线成立，遥操作采集设备和数据采集中心的单任务需求可能低于预期。</p><p class="x"><b>下一验证点：</b>第三方复现；国内整机厂是否采用并披露场景适配周期。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>小米12月1日提交论文（arXiv 2612.01730）、12月2日对外发布，模型参数量340亿，代码与权重已在 GitHub、Hugging Face 和 ModelScope 公开。</li><li>模型在同一框架内完成两件事：按机器人状态和场景描述生成头部与双腕的多视角画面；按一句指令同步编辑多个视角，支持迁移、替换、添加、移除、移动五类操作。</li><li>真机实验：五项任务每项只有1至8小时示范数据，共120次试验；用模型扩充数据后，未见环境平均成功率由11.1%升至82.2%，其中两项仅1小时数据的任务由0%升至88.9%。</li><li>仿真评测：12项 RoboDojo 任务的分布外成功率由4.4%升至16.3%。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>数据降本的第三条开源路线。</b>GR00T 2 靠人类视频预训练，RoboUniverse-10K 靠视频重建仿真环境，小米靠生成与编辑扩充真机数据，三者都在减少每个新场景的真机采集量。</li><li><b>对部署的含义是适配周期缩短。</b>少量示范加合成扩充即可适应新桌面、新光照，新场景上线的准备时间有望从周级降到天级，但需要整机厂实测验证。</li><li><b>证据强度有限。</b>真机每项任务的分布外测试每种策略只有9次，仿真中的提升幅度明显小于真机，论文未说明用于人形整机。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://arxiv.org/abs/2612.01730" target="_blank" rel="noopener">arXiv 2612.01730（12月1日提交）</a> · <a href="https://www.ithome.com/1/035/837.htm" target="_blank" rel="noopener">IT之家（12月2日18:10）</a></div>
+</article></section><section class="panel" id="p-s03"><h2><span class="num">§ 03</span>公司与产业链进展</h2><p class="hint">整机与零部件：区分公司披露与媒体报道，区分送样、定点、认证量产、批量订单、对外交付；重点看量产迹象和大规模投用证据。</p>
+<span class="anchor" id="ev-xpeng-iron"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">整机 · 定价与量产时间表</span><span class="age new">本期新增</span></div>
+  <h3>何小鹏：人形机器人 IRON 售价超过30万元、利润率约50%，约98%供外部商业伙伴，2027年1月硬件量产</h3>
+  <div class="vd"><p class="c"><b>研判：</b>小鹏给出人形机器人定价与利润率口径，量产时间表未变；属管理层说法，量产迹象要等2027年1月产线和订单数据。</p><div class="ipk">对标的的影响</div><ul class="ip"><li>小鹏汽车：若1月如期量产，将是国内车企系首家进入硬件量产的整机厂；供应商名单未披露，尚无法落到零部件标的。</li></ul><p class="rk2"><b>风险提示：</b>定价和利润率未经成本数据验证；首批场景展示性质较强，缺少连续作业和复购数据；触觉仍是公司自认的技术难点。</p><p class="x"><b>下一验证点：</b>2027年1月硬件量产是否如期；二季度发布时的订单、客户与供应商披露。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>小鹏汽车（9868.HK）董事长何小鹏在2026广州车展期间接受媒体采访称，IRON 国内售价将超过30万元（约4.5万美元），利润率可能在50%左右，接近汽车业务利润率的4倍。</li><li>他预计 IRON 量产交付后一年内实现较好盈利，未来3至5年机器人业务利润有望超过汽车业务。</li><li>按目前生产计划，约98%的机器人供外部商业合作伙伴；现阶段门店导购、博物馆导览等场景更具经济性，之后逐步拓展到工业应用；先在国内交付，再拓展海外。</li><li>时间表不变：2027年1月进入硬件量产，二季度正式对外发布。副董事长顾宏地称 IRON 优先在内部场景部署，2027年下半年对外销售。</li><li>何小鹏称触觉是主要技术难点，有望在今明两年取得突破。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>首次给出定价和利润率，但没有成本和订单。</b>30万元以上、50%利润率是量产前的管理层口径，对应单机成本约15万元，没有物料清单和客户订单佐证。</li><li><b>场景选择说明工业能力不足。</b>首批用于导购和导览，是对作业精度和连续作业要求较低的场景；这类部署不能作为工业规模化投用的证据。</li><li><b>两种说法需要对照。</b>“98%供外部”与“先内部部署、下半年对外销售”并存，对外交付的实际起点以二季度发布后的订单为准。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://www.ithome.com/1/036/263.htm" target="_blank" rel="noopener">IT之家转财联社（12月3日14:54）</a> · <a href="https://k.sina.cn/article_5952915705_162d248f906703uhkz.html" target="_blank" rel="noopener">每日经济新闻（新浪转载，12月3日15:23）</a> · <a href="https://cnevpost.com/2026/12/03/xpeng-humanoid-robot-to-be-priced-over-usd-44740/" target="_blank" rel="noopener">CnEVPost 转引证券时报（12月3日15:20）</a></div>
+</article></section><section class="panel" id="p-s04"><h2><span class="num">§ 04</span>地缘政治与宏观</h2><p class="hint">本期跟踪美国芯片出口管制听证、国内腿式机器人出口管制口径，以及北京人形机器人数据训练场计划。</p>
+<span class="anchor" id="ev-nvda-hearing"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">美国出口管制 · 芯片 · 立法</span><span class="age ">存量主线 · 本期更新</span></div>
+  <h3>黄仁勋北京时间12月3日23:00出席参议院公开听证，书面证词列出合规措施；两项芯片管制法案待审，中方本周未就腿式机器人管制给出新口径</h3>
+  <div class="vd"><p class="c"><b>研判：</b>美国对华芯片管制由追查执法走向立法，端侧算力放宽的可能性继续下降；中方腿式机器人出口管制的适用口径本周没有澄清。</p><div class="ipk">对标的的影响</div><ul class="ip"><li>宇树科技：开发者机型使用英伟达 Jetson，出口业务又受63号公告约束，两项不确定性都没有消除。</li><li>瑞芯微、地平线：国产端侧芯片的替代需求方向偏正面，自身受海外代工许可约束。</li></ul><p class="rk2"><b>风险提示：</b>法案若把追踪和许可要求扩展到端侧模组，使用 Jetson 的开发者机型供应受限；63号公告适用口径不明，宇树科技出口业务的不确定性延续。</p><p class="x"><b>下一验证点：</b>听证问答是否涉及端侧芯片和机器人；两项法案的审议日程；商务部下一次例行发布会。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>听证会定于美国东部时间12月3日上午10点（北京时间23:00）在参议院银行委员会举行。提前公布的书面陈述提出三条原则：全球人工智能基础设施建立在美国技术之上、美国优先获得最先进芯片、支持开放模型。</li><li>书面陈述列出的合规措施：新设首席合规官和全球情报副总裁，设立董事会层面的国家安全与出口管制监督委员会，推出追踪芯片去向的工具 Fleet Intelligence，首席安全官直接向黄仁勋汇报。</li><li>关于 Megaspeed：黄仁勋称当时不认为该公司向中国转移芯片，并承诺继续调查。</li><li>美联社称《芯片安全法案》和《AI Overwatch 法案》待审，均有两党支持，两党议员希望年底前采取行动。</li><li>中国方面：商务部12月3日例行新闻发布会的两个问题为入世25周年和《境外中资企业机构和人员安全管理指南》，没有涉及腿式机器人出口管制、稀土和芯片；外交部发言人在例行记者会上称对美国芯片出口管制的立场一贯。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>英伟达以自律换取不立法。</b>主动增设合规岗位和追踪工具，意在避免法案强制给芯片加装定位和追踪功能；法案若年底前推进，管制由企业自律转为法定义务。</li><li><b>端侧芯片仍不在讨论焦点。</b>书面证词和各家报道都没有提到 Jetson 和机器人，端侧算力对华出口仍处讨论阶段，没有规则草案。</li><li><b>63号公告的适用口径本周落空。</b>商务部例行发布会没有相关问答，12月29日生效前企业只能按公告文本自行评估，宇树科技的影响评估公告仍未发布。</li></ul></div></div>
+  <div class="mx"><span class="chip m1"><b>宇树科技</b>负面</span><span class="chip n0">其余10家中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://www.yahoo.com/news/politics/articles/read-nvidia-ceo-jensen-huangs-021524870.html" target="_blank" rel="noopener">CBS News 书面证词报道（雅虎转载，12月3日）</a> · <a href="https://www.wsls.com/business/2026/12/03/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill/" target="_blank" rel="noopener">美联社（WSLS 转载，12月3日）</a> · <a href="http://news.10jqka.com.cn/20261203/c682500823.shtml" target="_blank" rel="noopener">商务部12月3日例行新闻发布会（同花顺转载商务部网站）</a> · <a href="https://k.sina.cn/article_5952915720_162d249080670586ne.html" target="_blank" rel="noopener">外交部12月3日例行记者会（新浪转央视新闻）</a></div>
 </article>
-<article class="item">
-  <div class="ih"><span class="rk">2</span><span class="tg">国内整机 · 规模化投用</span>
-    <span class="age ">本期补录</span></div>
-  <h3>星动纪元在中国邮政的部署进入数十台级：杭州邮区中心45台人形机器人做包裹供件，广东覆盖8市11个枢纽</h3>
-  <div class="blk"><div class="kicker">事实</div><ul><li>杭州：星动纪元11月26日新闻稿称，中国邮政杭州邮区中心自2026年4月起测试，至今投入45台人形机器人，承担包裹抓取、翻面、剔除异形件和供件上包；公司称这是全国同类邮政作业中规模最大的机器人测试部署。</li><li>效率：杭州项目初期每小时500至600件，特定测试时段约1200件，作业准确率超过90%。</li><li>广东：11月17日新闻稿称，与中国邮政广东省分公司的项目已覆盖广州、深圳、东莞、江门、汕头、汕尾、揭阳、河源8市的11个邮政枢纽，平均供件效率每小时1500件以上，与熟练工人相当；广州邮区中心试点始于2026年3月，未披露台数。</li><li>中国邮政杭州市分公司表示，将在更多作业环节加快引入智能分拣、安检等自动化设备。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li><b>单一站点45台，是规模化投用的早期证据。</b>任务是分拣供件，结构化、重复度高，与海外 Agility 在 GXO 仓库搬箱属于同一类场景；台数已超过多数工厂试点的个位数水平。</li><li><b>仍在测试阶段，不是采购订单。</b>杭州项目公司自己的表述是测试部署，效率在每小时500至1200件之间波动；两份新闻稿都没有合同金额、采购方式和连续作业时长。</li><li><b>物流分拣的复制速度可能快于工厂。</b>邮政和快递的分拣点多、岗位同质，单站验证通过后可以按站点复制，不必像工厂那样逐个工位适配。</li></ul></div>
-  <div class="vd"><div class="kicker">结论与验证点</div><p class="c">结论：国内人形机器人在物流分拣场景出现数十台级的单站部署，是规模化投用的早期证据；升级为批量订单要看邮政系统的采购合同。</p>
-    
-    <p class="x"><b>下一验证点：</b>中国邮政或快递企业的采购招标与合同金额；杭州项目转入常态化运营；星动纪元披露累计交付台数。</p></div>
-  <div class="ten"><div class="mx"><span class="chip n0 allneu"><b>十一家核心标的</b>均为中性</span></div></div>
-  <div class="srcs"><b>来源</b><a href="https://en.prnasia.com/releases/apac/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post-558244.shtml" target="_blank" rel="noopener">星动纪元新闻稿（美通社，11月26日）</a> · <a href="https://en.prnasia.com/releases/apac/robotera-expands-humanoid-robot-deployment-across-china-post-s-guangdong-network-reaching-eight-cities-province-wide-556752.shtml" target="_blank" rel="noopener">星动纪元新闻稿（美通社，11月17日）</a></div>
-</article><h2 id="s4"><span class="num">§ 04</span>地缘政治与宏观</h2><p class="hint">本节跟踪工信部人形机器人强制性国标拟立项公示，以及美国对华芯片出口管制与国会听证。</p>
-<article class="item">
-  <div class="ih"><span class="rk">1</span><span class="tg">中国 · 标准法规 · 立项公示</span>
-    <span class="age new">本期新增</span></div>
-  <h3>工信部公示9项人形机器人强制性国家标准立项，覆盖安全、电磁兼容、伦理、数据记录与整机管理</h3>
-  <div class="blk"><div class="kicker">事实</div><ul><li>工信部科技司12月2日公示：申请立项《人形机器人 电气安全要求》等9项强制性国家标准制修订计划项目，公示期为12月3日至9日。</li><li>9项标准为：电气安全要求、机械安全要求、充电器安全要求、电磁兼容要求、伦理设计要求、密码应用技术要求、敏感个人信息保护要求、数据记录系统、整机管理要求；全部为新制定，项目周期18个月。</li><li>主要起草单位包括中国电子技术标准化研究院、北京人形机器人创新中心、优必选（9880.HK）、智元、宇树科技（688836.SH）、工信部电子五所等。</li><li>央视新闻报道，《伦理设计要求》覆盖研发、生产、运营、监管和回收全生命周期，要求开机后持续提示机器人身份、情感陪伴模式可一键关闭、禁止诱导情感依赖、生物特征加密存储、报废时数据不可恢复销毁，每台设备绑定唯一且不可篡改的编码。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li><b>人形机器人首次进入强制性标准立项。</b>强制性国家标准发布实施后，不达标的产品不得生产销售。按18个月周期推算，最早2028年年中前后完成制定，短期不影响出货。</li><li><b>有利于头部整机厂。</b>优必选、智元、宇树都在起草单位中，标准要求与其现有设计的衔接成本较低；中小厂商要补电气、机械、电磁兼容的检测认证，合规成本上升。</li><li><b>约束主要落在家庭和公共场景。</b>伦理、个人信息保护、数据记录和唯一编码针对陪伴类和面向公众的产品；工厂、物流等工业场景主要受电气和机械安全要求影响。</li></ul></div>
-  <div class="vd"><div class="kicker">结论与验证点</div><p class="c">结论：人形机器人进入强制性标准立项阶段，短期不影响出货，中期抬高准入门槛，有利于参与起草的头部整机厂。</p>
-    <div class="imp"><b>对标的的影响</b><ul><li>优必选、宇树科技：均为多项标准的起草单位，合规衔接成本低于行业平均，是中期的相对优势，不涉及订单。</li></ul></div>
-    <p class="x"><b>下一验证点：</b>12月9日公示期结束后的立项批复；征求意见稿中的具体技术指标；检测认证机构安排。</p></div>
-  <div class="ten"><div class="mx"><span class="chip n0 allneu"><b>十一家核心标的</b>均为中性</span></div></div>
-  <div class="srcs"><b>来源</b><a href="https://www.miit.gov.cn/jgsj/kjs/jscx/bzgf/art/2026/art_e6808e5ec55a46578b6992e7836c4e78.html" target="_blank" rel="noopener">工信部科技司公示（12月2日）</a> · <a href="https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/b832f7923a304758a897f33b2128c9f4.pdf" target="_blank" rel="noopener">公示附件：强制性国家标准制修订计划</a> · <a href="https://finance.sina.com.cn/tech/digi/2026-12-02/doc-inkauhku6757212.shtml" target="_blank" rel="noopener">央视新闻（IT之家、新浪科技转载，12月2日）</a></div>
-</article>
-<article class="item">
-  <div class="ih"><span class="rk">2</span><span class="tg">美国出口管制 · 芯片 · 执法</span>
-    <span class="age new">本期新增</span></div>
-  <h3>英伟达黄仁勋在美国国会承认部分芯片流入中国，12月3日出席参议院公开听证；对华芯片管制转向追查执法</h3>
-  <div class="blk"><div class="kicker">事实</div><ul><li>12月1日，黄仁勋在美国众议院外交事务委员会和中国问题特别委员会接受约11至12小时的闭门问询。出席议员称，他在宣誓后承认部分英伟达芯片被转运到中国，改变了2025年“没有证据显示芯片被转运”的说法。</li><li>涉事公司 Megaspeed 及6家关联公司11月23日被美国商务部列入实体清单；路透报道其涉及受出口管制的英伟达硬件合同额133亿美元。</li><li>后续日程：英伟达总法律顾问12月2日接受同样两个委员会问询；黄仁勋12月3日出席参议院银行委员会公开听证；该委员会主席已要求商务部保存英伟达相关记录，并表示准备强制商务部长卢特尼克作证。</li><li>市场：12月2日英伟达收151.72美元，跌3.00%；费城半导体指数跌2.59%，纳斯达克指数跌0.45%，道琼斯指数涨0.63%。</li></ul></div>
-  <div class="blk view"><div class="kicker">分析</div><ul><li><b>执法收紧走在规则之前。</b>国会两党同时向英伟达和商务部施压，商务部短期内放宽对华芯片出口的空间变小。</li><li><b>对机器人的传导在端侧算力。</b>Jetson 对华出口是否受限仍在讨论阶段，没有新规则；宇树 G1 等开发者机型使用 Jetson，听证之后出台更严规则的概率上升。</li><li><b>与国产芯片代工受限叠加。</b>11月生效的规则已要求中国设计公司的先进制程海外代工申请许可，进口和国产两条算力路线同时承压。</li></ul></div>
-  <div class="vd"><div class="kicker">结论与验证点</div><p class="c">结论：美国对华芯片管制进入追查执法阶段，端侧算力对华出口放宽的可能性下降，国内整机厂的算力供应风险上升。</p>
-    <div class="imp"><b>对标的的影响</b><ul><li>宇树科技：开发者机型使用英伟达 Jetson，若端侧算力纳入管制，科研和开发者机型的供应受影响。</li><li>瑞芯微、地平线：国产端侧芯片的替代需求方向偏正面，自身受海外代工许可约束。</li></ul></div><p class="risk"><b>风险提示：</b>端侧算力管制仍在讨论阶段、没有时间表，但国会听证后出台更严规则的概率上升，依赖 Jetson 的机型存在供应不确定性。</p>
-    <p class="x"><b>下一验证点：</b>12月3日（美国东部）参议院银行委员会听证；BIS 是否发布端侧算力相关规则；商务部长作证安排。</p></div>
-  <div class="ten"><div class="mx"><span class="chip n0 allneu"><b>十一家核心标的</b>均为中性</span></div></div>
-  <div class="srcs"><b>来源</b><a href="https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/" target="_blank" rel="noopener">TechCrunch（12月2日）</a> · <a href="https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/" target="_blank" rel="noopener">Fortune（12月2日）</a> · <a href="https://en.sedaily.com/world/2026/12/03/nvidia-falls-3-percent-on-jensen-huang-hearing-dow-rises" target="_blank" rel="noopener">首尔经济日报（12月3日）</a> · <a href="https://qt.gtimg.cn/q=usTSLA,usNVDA,usXPEV,usDJI,usIXIC,usINX,sh688836,hk09880,sh688585,sz002050,sh601689,sh601100,sh603009,sh603667,sh688017,sz002472,sz300124,sz000810,hk02050,hk09868" target="_blank" rel="noopener">腾讯行情（美股12月2日收盘）</a></div>
-</article><h2 id="s5"><span class="num">§ 05</span>其他动态</h2><p class="hint">辅助参考。未达到正文门槛、但与跟踪标的相关的公告和进展，每条一句事实加一句研判。</p><div class="bf"><div class="bfi"><b>人形机器人峰会</b>　12月1日至2日硅谷 Humanoids Summit 现场报道很少：首尔经济日报现场稿称特斯拉 Optimus 以模型形式展出，NASA 约翰逊航天中心主旨演讲称人形机器人用于太空仍有诸多挑战；议程中有1X COO 讲“从首批机器人到量产”、智元美洲副总裁、本田灵巧操作、Skild AI 与 Genesis AI 演讲，未检索到新品发布或量产数据。 <span class="bfn">Optimus 未见可核实的自主作业演示；量产进度看北京时间12月4日05:00股东大会。</span> <span class="bfs"><a href="https://en.sedaily.com/world/2026/12/03/robots-instead-of-people-nasa-flags-hurdles-for-space" target="_blank" rel="noopener">首尔经济日报峰会现场稿（12月3日）</a> · <a href="https://humanoidssummit.com/silicon-valley-2026-agenda" target="_blank" rel="noopener">Humanoids Summit 议程</a></span></div><div class="bfi"><b>特斯拉</b>　年度股东大会定于北京时间12月4日05:00（美国中部12月3日15:00）在得州超级工厂举行，X 和 YouTube 直播；12月2日收424.59美元，涨0.03%。 <span class="bfn">看周产量、得州工厂进度、对外交付时间表和手部方案。</span> <span class="bfs"><a href="https://notateslaapp.com/news/5118/how-to-watch-teslas-2026-shareholder-meeting" target="_blank" rel="noopener">Not a Tesla App（12月2日）</a></span></div><div class="bfi"><b>隔夜美股</b>　12月2日道琼斯指数涨0.63%，纳斯达克指数跌0.45%，标普500指数跌0.04%；英伟达跌3.00%，小鹏汽车跌5.45%，Agility Robotics 跌3.88%。 <span class="bfn">芯片股受听证拖累，对A股算力和机器人板块的开盘情绪偏负面。</span> <span class="bfs"><a href="https://qt.gtimg.cn/q=usTSLA,usNVDA,usXPEV,usDJI,usIXIC,usINX,sh688836,hk09880,sh688585,sz002050,sh601689,sh601100,sh603009,sh603667,sh688017,sz002472,sz300124,sz000810,hk02050,hk09868" target="_blank" rel="noopener">腾讯行情（美股12月2日收盘）</a> · <a href="https://en.sedaily.com/world/2026/12/03/nvidia-falls-3-percent-on-jensen-huang-hearing-dow-rises" target="_blank" rel="noopener">首尔经济日报（12月3日）</a></span></div><div class="bfi"><b>小鹏汽车</b>　广州车展展台用8台 IRON 做迎宾、导览和车辆讲解，重申2027年1月硬件量产、二季度面向商业客户发布、下半年全球上市；小鹏科技园二期12月1日在广州开工，总投资10亿元，含车与机器人的研发中试基地，预计2030年竣工。 <span class="bfn">展台迎宾属于展示场景，不算投用证据；量产时间表没有变化。</span> <span class="bfs"><a href="http://k.sina.com.cn/article_5953190046_162d6789e06703yngl.html" target="_blank" rel="noopener">经济参考报（新浪转载，12月3日）</a> · <a href="http://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkaunsz0736268.shtml" target="_blank" rel="noopener">新快报（新浪转载，12月3日）</a></span></div><div class="bfi"><b>具身数据集</b>　智源研究院11月24日发布、蚂蚁数科共建的第一人称数据集 HumanCOIN 共12500小时，覆盖厨房、工厂车间、物流仓储等38类场景，部分数据同步采集视线、前臂肌电和脑电。 <span class="bfn">第一人称数据集规模继续扩大，对创维数字数据采集设备是方向性信息，不是订单证据。</span> <span class="bfs"><a href="http://news.10jqka.com.cn/20261201/c682405107.shtml" target="_blank" rel="noopener">同花顺财经（转蚂蚁数科，12月1日）</a></span></div><div class="bfi"><b>康耐视收购 RealSense</b>　美国机器视觉公司康耐视12月2日完成对深度相机厂商 RealSense 的收购，对价约5亿美元；宇树 G1 头部使用 RealSense D435i 深度相机。 <span class="bfn">RealSense 称2027年前独立运营、产品路线和供货渠道不变，对宇树等客户的供货暂无影响。</span> <span class="bfs"><a href="https://www.prnewswire.com/news-releases/cognex-completes-acquisition-of-realsense-302954823.html" target="_blank" rel="noopener">康耐视新闻稿（12月2日）</a> · <a href="https://www.humanoidsdaily.com/news/cognex-completes-realsense-acquisition" target="_blank" rel="noopener">Humanoids Daily（12月2日）</a></span></div><div class="bfi"><b>信捷电气</b>　12月2日业绩说明会称，无框力矩电机、驱控和编码器为自研，正与战略客户合作开发一体化关节模组，并研发空心杯电机；未披露客户和订单。 <span class="bfn">属于研发布局，不是定点或订单证据。</span> <span class="bfs"><a href="http://static.cninfo.com.cn/finalpage/2026-12-03/1225703147.PDF" target="_blank" rel="noopener">巨潮资讯网｜信捷电气公告</a></span></div></div><h2 id="s6"><span class="num">§ 06</span>关键事件日历</h2><p class="hint">未来两周及重要远期节点。</p><div class="tw cal"><table><tr><th>时间</th><th>事项</th><th>看什么</th></tr><tr><td class="nm" style="white-space:normal">12月3日（周四，推定）</td><td>商务部例行新闻发布会（尚未预告）</td><td>63号公告对双足机器人和海外建厂的适用口径</td></tr><tr><td class="nm" style="white-space:normal">12月3日（美国东部）</td><td>英伟达黄仁勋出席美国参议院银行委员会公开听证</td><td>芯片转运的追责范围；是否涉及 Jetson 等端侧算力对华出口</td></tr><tr><td class="nm" style="white-space:normal">12月3日至9日</td><td>工信部9项人形机器人强制性国家标准立项公示期</td><td>公示结束后的立项批复；征求意见稿的技术指标</td></tr><tr><td class="nm" style="white-space:normal">12月4日 05:00（北京时间）</td><td>特斯拉年度股东大会</td><td>周产量、得州工厂进度、对外交付时间表、手部方案</td></tr><tr><td class="nm" style="white-space:normal">12月5日至6日（媒体口径）</td><td>特斯拉在伦敦安排 Optimus 现场互动</td><td>展示形式：遥操作还是自主作业</td></tr><tr><td class="nm" style="white-space:normal">12月中旬（媒体口径）</td><td>中美元首会晤</td><td>稀土暂停期续期、芯片与机器人管制是否纳入议题</td></tr><tr><td class="nm" style="white-space:normal">12月29日</td><td>63号公告（腿式机器人出口管制）生效</td><td>首批许可受理；宇树科技的影响评估</td></tr><tr><td class="nm" style="white-space:normal">2027年1月5日至10日</td><td>CES：LG 展示双足 CLOiD、三星拟发布人形机器人；稀土管制暂停期1月10日到期</td><td>韩系方案的规格与供应商；暂停期是否续期</td></tr></table></div><div class="legend">每条消息底部为十一家核心标的：红为正面、绿为负面、灰为中性，十一家均为中性时合并为一个标签；表示本期消息的边际影响，不是股价预测。本看板只做信息跟踪与研判，不构成投资建议。</div></div></body></html>
+<span class="anchor" id="ev-bj-data-plan"></span><article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">中国产业政策 · 具身数据</span><span class="age new">本期新增</span></div>
+  <h3>北京市经信局印发高精尖产业数据行动计划：具身智能领域打造国家级人形机器人数据训练场和具身数据开源平台</h3>
+  <div class="vd"><p class="c"><b>研判：</b>北京把人形机器人数据训练场写入正式文件，具身数据的政府端需求方向明确，订单要等训练场招标。</p><div class="ipk">对标的的影响</div><ul class="ip"><li>创维数字：第一视角采集设备属于训练场的采购品类，方向偏正面，需看到招标或订单。</li></ul><p class="rk2"><b>风险提示：</b>文件没有资金和量化指标，落地节奏取决于财政安排；训练场若以开源数据为主，会压低商业数据采集服务的价格。</p><p class="x"><b>下一验证点：</b>训练场的承建主体与招标公告；具身数据国家标准立项清单。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>北京市经济和信息化局12月2日印发《北京市高精尖产业数据高质量发展行动计划（2026—2028年）》，共14项措施。</li><li>总体目标：到2028年建成200个高精尖产业高质量数据集，服务100个行业模型和智能体应用，落地100个数据赋能应用场景，建设10个“模数共振”空间，培育50家数据智能企业。</li><li>具身智能是七个重点领域之一，文件提出重点打造国家级人形机器人数据训练场和具身数据开源平台，建设运动轨迹、触觉信息、操作序列等数据集。</li><li>具身智能部分没有单列量化指标，文件没有披露资金安排。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>政策阶段由讨论进到已公布。</b>此前只有计划口径的报道，本次为正式印发；与国家数据局11月启动的具身智能数据国家标准研制相衔接。</li><li><b>需求指向采集设备和数据服务。</b>训练场和开源平台的建设内容是遥操作、第一视角采集和标注，对应政府端的设备采购和数据服务需求。</li><li><b>订单要等招标。</b>文件没有预算和时间节点，对设备厂商是需求方向的确认，不是订单证据。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://tech.qianlong.com/2026/1203/8758734.shtml" target="_blank" rel="noopener">北京商报（千龙网转载，12月3日13:22）</a> · <a href="https://www.cfi.net.cn/p20261203000172.html" target="_blank" rel="noopener">财联社（中财网转载，12月3日08:41）</a></div>
+</article></section><section class="panel" id="p-s05"><h2><span class="num">§ 05</span>其他动态</h2><p class="hint">辅助参考：未达正文门槛、但与跟踪标的相关的公告和进展，每条一句事实加一句研判。</p><div class="bf"><div class="bfi"><b class="w">现代摩比斯</b>12月3日宣布将在 CES 2027（1月6日至9日）首次展出机器人手部夹爪并展示执行器；重申波士顿动力 Atlas 进入量产后由其供应执行器，没有披露数量、时间和规格。<span class="bfn">韩系整机的执行器和手部由集团内配套，中国零部件厂进入现代和波士顿动力体系的空间有限。</span><span class="bfs"><a href="https://www.ajupress.com/view/20261203112231223" target="_blank" rel="noopener">Aju Press（12月3日）</a> · <a href="https://www.fnnews.com/news/202612030849060922" target="_blank" rel="noopener">韩国 Financial News（12月3日）</a></span></div></div></section><section class="panel" id="p-s06"><h2><span class="num">§ 06</span>关键事件日历</h2><p class="hint">未来两周及重要远期节点。</p><div class="tw"><table><thead><tr><th style="width:170px;text-align:left">时间</th><th style="text-align:left">事件与跟踪要点</th><th style="width:150px;text-align:left">涉及标的</th></tr></thead><tbody><tr><td class="nm" style="white-space:normal">12月3日 23:00（北京时间）</td><td style="white-space:normal"><b>黄仁勋出席美国参议院银行委员会公开听证</b><br><span class="sub">问答是否涉及 Jetson 等端侧芯片；两项芯片法案的推进表态</span></td><td class="sub" style="white-space:normal">宇树科技、英伟达</td></tr><tr><td class="nm" style="white-space:normal">12月4日 05:00（北京时间）</td><td style="white-space:normal"><b>特斯拉年度股东大会</b><br><span class="sub">周产量、得州工厂进度、对外交付时间表、手部方案</span></td><td class="sub" style="white-space:normal">特斯拉、三花智控、拓普集团</td></tr><tr><td class="nm" style="white-space:normal">12月5日至6日（媒体口径）</td><td style="white-space:normal"><b>特斯拉在伦敦安排 Optimus 现场互动</b><br><span class="sub">展示形式：遥操作还是自主作业</span></td><td class="sub" style="white-space:normal">特斯拉</td></tr><tr><td class="nm" style="white-space:normal">12月9日</td><td style="white-space:normal"><b>工信部9项人形机器人强制性国家标准立项公示期满</b><br><span class="sub">立项批复；征求意见稿的技术指标</span></td><td class="sub" style="white-space:normal">优必选、宇树科技</td></tr><tr><td class="nm" style="white-space:normal">12月中旬（媒体口径）</td><td style="white-space:normal"><b>中美元首会晤</b><br><span class="sub">稀土暂停期续期、芯片与机器人管制是否纳入议题</span></td><td class="sub" style="white-space:normal">宇树科技、特斯拉</td></tr><tr><td class="nm" style="white-space:normal">12月29日</td><td style="white-space:normal"><b>63号公告（腿式机器人出口管制）生效</b><br><span class="sub">首批许可受理；宇树科技的影响评估</span></td><td class="sub" style="white-space:normal">宇树科技</td></tr><tr><td class="nm" style="white-space:normal">2027年1月上旬</td><td style="white-space:normal"><b>CES 2027：三星拟发布人形机器人，LG 展示双足 CLOiD，现代摩比斯首展机器人手部夹爪；稀土管制暂停期1月10日到期</b><br><span class="sub">韩系方案的规格与供应商；暂停期是否续期</span></td><td class="sub" style="white-space:normal">特斯拉、非中国供应链</td></tr><tr><td class="nm" style="white-space:normal">2027年1月</td><td style="white-space:normal"><b>小鹏 IRON 进入硬件量产（公司时间表）</b><br><span class="sub">产线与产量数据；供应商披露</span></td><td class="sub" style="white-space:normal">小鹏汽车</td></tr></tbody></table></div><p class="legend">影响评级五档：显著正面、正面、中性、负面、显著负面（A股口径红为正面、绿为负面），表示本期消息的边际影响，不是股价预测；本看板只做信息跟踪与研判，不构成投资建议。</p></section><footer>仅供参考，不构成投资建议</footer></main></div><script>
+(function(){
+  document.body.classList.add('tabs');
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(pid, target){
+    panels.forEach(function(p){p.classList.toggle('show', p.id===pid);});
+    document.querySelectorAll('.nav > a[data-p]').forEach(function(a){a.classList.toggle('on', a.getAttribute('data-p')===pid);});
+    document.querySelectorAll('.nav .subs').forEach(function(s){s.classList.toggle('open', s.getAttribute('data-p')===pid);});
+    document.querySelectorAll('.nav .subs a').forEach(function(a){a.classList.toggle('on', target && a.getAttribute('href')==='#'+target);});
+    if(target){
+      var el=document.getElementById(target);
+      if(el){
+        el.scrollIntoView({block:'start'});
+        var card=el.nextElementSibling;
+        if(card&&card.classList.contains('item')){card.classList.add('flash');setTimeout(function(){card.classList.remove('flash');},1600);}
+      }
+    } else { window.scrollTo(0,0); }
+  }
+  function route(){
+    var h=(location.hash||'#p-s01').slice(1);
+    var el=document.getElementById(h);
+    if(!el){show('p-s01');return;}
+    if(el.classList.contains('panel')){show(h);return;}
+    var p=el.closest('.panel');
+    show(p?p.id:'p-s01', h);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script></body></html>
