@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>机器人产业链每日跟踪 · 2026-12-11 早间版</title><style>
+:root{--bg:#eef2f1;--card:#fff;--line:#d9e1e2;--line2:#e9eeef;--ink:#13202a;--ink2:#34434d;--mut:#66747c;
+--teal:#0e6b66;--teal2:#0b4f4b;--teal-s:#e5f1ef;--deep:#103f3b;--red:#b42f2a;--red-s:#fbecea;--grn:#1d7a4c;--grn-s:#e7f4ec;
+--amb:#9a6500;--amb-s:#fbf1dc;--side:248px;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.72 -apple-system,"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans CJK SC",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+.app{display:grid;grid-template-columns:var(--side) minmax(0,1fr);min-height:100vh}.app>*{min-width:0}
+/* ---------- 侧栏 ---------- */
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;background:#fff;border-right:1px solid var(--line);padding:18px 14px 20px;display:flex;flex-direction:column}
+.brand{display:flex;gap:10px;align-items:center;padding:2px 6px 16px;border-bottom:1px solid var(--line2);margin-bottom:12px}
+.brand .lg{width:34px;height:34px;border-radius:8px;background:var(--deep);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:.5px}
+.brand b{display:block;font-size:15px;line-height:1.3}.brand span{font-size:11.5px;color:var(--mut)}
+.grp{font-size:11px;color:var(--mut);letter-spacing:.08em;margin:14px 8px 6px}
+.nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:7px;color:var(--ink2);font-size:13.5px;line-height:1.35}
+.nav a:hover{background:#f2f6f6;text-decoration:none}
+.nav a.on{background:var(--teal-s);color:var(--teal2);font-weight:600}
+.nav a svg{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav a .ct{margin-left:auto;font-size:11px;color:var(--mut);font-weight:400;background:#f0f4f4;border-radius:9px;padding:0 7px}
+.nav .subs{display:none;margin:2px 0 6px 18px;border-left:1px solid var(--line);padding-left:6px}
+.nav .subs.open{display:block}
+.nav .subs a{font-size:12.5px;padding:5px 8px;color:var(--mut)}
+.nav .subs a .d{width:6px;height:6px;border-radius:50%;flex:none;background:#c6d0d2}
+.nav .subs a .d.m{background:var(--grn)}.nav .subs a .d.p{background:var(--red)}
+.nav .subs a.on{color:var(--teal2);background:transparent;font-weight:600}
+.side .foot{margin-top:auto;padding:14px 8px 0;border-top:1px solid var(--line2);font-size:11.5px;color:var(--mut);line-height:1.6}
+.side .foot b{color:var(--ink2);font-weight:600}
+/* ---------- 主区 ---------- */
+.main{min-width:0;padding:22px 34px 40px;max-width:1480px}
+.top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
+.top .crumb{font-size:12.5px;color:var(--mut)}.top h1{font-size:22px;margin:2px 0 0;letter-spacing:.02em}
+.top .meta{font-size:12px;color:var(--mut);text-align:right;line-height:1.7}.top .meta b{color:var(--ink2);font-weight:600}
+.badge{display:inline-block;font-size:11px;padding:1px 8px;border-radius:10px;background:var(--amb-s);color:var(--amb);font-weight:600;margin-left:8px;vertical-align:3px}
+.edn{font-size:12.5px;color:var(--mut);background:#fff;border:1px solid var(--line);border-radius:8px;padding:7px 12px;margin:0 0 16px}
+.panel{display:block}
+body.tabs .panel{display:none}body.tabs .panel.show{display:block}
+.ph{display:flex;align-items:baseline;gap:12px;margin:2px 0 4px}
+.panel h2{font-size:19px;margin:0;display:flex;align-items:baseline;gap:10px}
+.panel h2 .num{font-family:var(--mono);font-size:12px;color:var(--teal);background:var(--teal-s);padding:1px 7px;border-radius:4px;font-weight:600}
+.panel .hint{font-size:12.5px;color:var(--mut);margin:2px 0 14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px}
+/* ---------- 总览 ---------- */
+.ov{margin-bottom:12px}
+.hero{background:linear-gradient(135deg,#103f3b,#0d5752);color:#eaf4f2;border-radius:12px;padding:14px 22px 15px}
+.hero .k{font-size:11.5px;letter-spacing:.12em;color:#9fd1c9}
+.hero h2{color:#fff;font-size:18px;line-height:1.5;margin:3px 0 6px}
+.hero p{margin:0;font-size:13.5px;line-height:1.75;color:#d9ece8}
+.hero .pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 26px;margin:2px 0 6px;padding:0;list-style:none}
+.hero .pts a{display:flex;gap:8px;align-items:flex-start;color:#e6f3f0;font-size:13.5px;line-height:1.6;padding:2px 0}
+.hero .pts a:hover{color:#fff;text-decoration:none}.hero .pts a:hover span.t{text-decoration:underline}
+.hero .pts .i{flex:none;font-family:var(--mono);font-size:11px;font-weight:700;color:#103f3b;background:#9fd1c9;border-radius:4px;padding:0 5px;margin-top:3px;line-height:1.5}
+.hero p.rt{font-size:12.5px;color:#b9dcd6;border-top:1px solid rgba(255,255,255,.14);padding-top:6px;margin-top:4px}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kp{padding:13px 15px}.kp .l{font-size:12px;color:var(--mut)}.kp .v{font-size:22px;font-weight:700;letter-spacing:.01em;margin:3px 0 0;font-variant-numeric:tabular-nums}
+.kp .dl{font-size:12px;font-weight:600}.kp .n{font-size:11.5px;color:var(--mut);margin-top:2px}
+.up{color:var(--red)}.dn{color:var(--grn)}.flat{color:var(--mut)}
+.secttl{display:flex;align-items:baseline;gap:10px;margin:14px 0 8px}
+.secttl h3{margin:0;font-size:16px}.secttl.cl{margin-top:18px}.secttl.cl h2{font-size:17px}.secttl span{font-size:12px;color:var(--mut)}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.bd{padding:7px 11px 8px;border-left:4px solid #c6d0d2;border-radius:9px}
+.bd.s2,.bd.s1{border-left-color:var(--red)}.bd.s-1,.bd.s-2{border-left-color:var(--grn)}
+.bd .r1{display:flex;justify-content:space-between;align-items:baseline;gap:6px}
+.bd .nm{font-weight:700;font-size:14px}.bd .cd{font-family:var(--mono);font-size:10.5px;color:var(--mut);margin-left:5px}
+.bd .px{font-size:12.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bd .r1>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.bd .r2{display:flex;gap:7px;align-items:flex-start;margin-top:3px}
+.bd .st{flex:none;display:inline-block;font-size:11px;font-weight:600;padding:0 7px;border-radius:9px;line-height:1.7;margin-top:1px}
+.st.p2,.st.p1{background:var(--red-s);color:var(--red)}.st.m1,.st.m2{background:var(--grn-s);color:var(--grn)}.st.n0{background:#eef2f3;color:var(--ink2)}
+.bd .nt{font-size:12px;color:var(--ink2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 核心结论卡片 */
+.core{padding:20px 24px 16px;margin:0 0 14px;scroll-margin-top:14px}
+.core .ch{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.core .no{font-family:var(--mono);font-weight:700;font-size:13px;color:#fff;background:var(--deep);border-radius:6px;padding:2px 8px}
+.core .tg{font-size:12px;color:var(--teal2);background:var(--teal-s);border-radius:10px;padding:1px 9px}
+.core .gos{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}.core .go{font-size:12.5px;font-weight:600}
+.core h3{font-size:17px;line-height:1.55;margin:10px 0 12px;color:var(--ink)}
+.core .q4{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.core .qb{border-radius:8px;padding:11px 14px 12px;border:1px solid var(--line2);background:#f7f9f9}
+.core .qb p{margin:0;color:var(--ink2)}
+.core .qb.nw p,.core .qb.an p{font-size:14px;line-height:1.8}
+.core .qb.nx p,.core .qb.rs p{font-size:13px;line-height:1.7}
+.core .qk{font-size:11.5px;font-weight:700;letter-spacing:.08em;margin-bottom:4px;color:var(--mut)}
+.core .qb.an{background:var(--teal-s);border-color:#cfe3e0;border-left:4px solid var(--teal)}
+.core .qb.an .qk{color:var(--teal2)}.core .qb.an p{color:var(--ink)}
+.core .qb.nw{background:#fff;border:1px solid var(--line)}  /* 2026-12-04 用户指示：新闻概况白底细边框，与AI日报一致，不与验证点同色 */
+.core .qb.nx{border-left:4px solid #b9c6c9}
+.core .qb.rs{background:var(--red-s);border-color:#f0d3cf;border-left:4px solid var(--red)}
+.core .qb.rs .qk{color:var(--red)}.core .qb.rs p{color:#7d241f}
+.bd .px .pxt{display:block;text-align:right;font-size:10.5px;color:var(--mut);line-height:1.3}
+.kk{font-size:11.5px;font-weight:700;color:var(--teal);letter-spacing:.08em;margin-bottom:4px}
+.imp{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:13px}
+.imp th{font-size:11.5px;color:var(--mut);font-weight:600;text-align:left;border-bottom:1px solid var(--line);padding:5px 8px}
+.imp td{border-bottom:1px solid var(--line2);padding:6px 8px;vertical-align:top;line-height:1.6}
+.imp td.n{white-space:nowrap;font-weight:600;width:96px}.imp td.s{white-space:nowrap;width:86px}
+.imp .st{font-size:11.5px;font-weight:600;padding:1px 8px;border-radius:9px}
+.cw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:10px}
+.cw div{font-size:13px;line-height:1.7;padding:9px 12px;border-radius:8px;background:#f5f8f8;color:var(--ink2)}
+.cw div.rk{background:var(--red-s);color:#7d241f}
+.cw b{display:block;font-size:11.5px;letter-spacing:.06em;margin-bottom:2px}
+.core .mx{margin:10px 0 2px;display:flex;flex-wrap:wrap;gap:6px}.core .mx .chip{cursor:default}
+.core .src{font-size:12px;color:var(--mut);margin-top:10px}.core .src a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+.core .old{display:none}
+/* 条目一览 */
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.li{display:flex;gap:10px;align-items:flex-start;padding:10px 13px;border-radius:10px;background:#fff;border:1px solid var(--line);color:var(--ink)}
+.li:hover{border-color:var(--teal);text-decoration:none}
+.li .sx{font-family:var(--mono);font-size:11px;color:var(--teal);background:var(--teal-s);border-radius:4px;padding:1px 6px;flex:none;margin-top:2px}
+.li .tt{font-size:13px;line-height:1.55}.li .tt small{display:block;color:var(--mut);font-size:11.5px;margin-top:2px}
+/* ---------- 正文条目 ---------- */
+.anchor{display:block;position:relative;top:-14px;visibility:hidden}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px 14px;margin:0 0 14px;transition:box-shadow .3s,border-color .3s}
+.item.flash{border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,107,102,.18)}
+.item .ih{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.item .rk{font-family:var(--mono);font-weight:700;font-size:12px;color:#fff;background:var(--teal);border-radius:5px;padding:1px 7px}
+.item .tg{font-size:12px;color:var(--teal2);background:var(--teal-s);border-radius:10px;padding:1px 9px}
+.item .age{font-size:11.5px;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:0 8px}
+.item .age.new{color:var(--red);border-color:#efc9c5}
+.item h3{font-size:16px;line-height:1.6;margin:9px 0 10px}
+.item .vd{background:#f4f9f8;border:1px solid #cfe3e0;border-left:4px solid var(--teal);border-radius:8px;padding:10px 14px;margin:0 0 12px}
+.item .vd p{margin:3px 0;font-size:13.5px;line-height:1.75}.item .vd p.c{font-weight:600;color:var(--ink)}
+.item .vd p.rk2{color:#8a2721;background:var(--red-s);border-radius:5px;padding:4px 9px;margin:6px 0}
+.item .vd p.x{font-size:13px;color:var(--ink2)}
+.item .fv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+.item .blk{margin:0}.item .kicker{font-size:11.5px;font-weight:700;color:var(--teal);letter-spacing:.08em;margin-bottom:3px}
+.item .blk ul{margin:0;padding-left:18px}.item .blk li{font-size:13.5px;line-height:1.8;color:var(--ink2);margin:0 0 5px}
+.item .mx{margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;border-radius:10px;padding:1px 9px;background:#eef2f3;color:var(--ink2)}
+.chip b{margin-right:4px}.chip.p1,.chip.p2{background:var(--red-s);color:var(--red)}.chip.m1,.chip.m2{background:var(--grn-s);color:var(--grn)}
+.item .srcs{font-size:12px;color:var(--mut);border-top:1px dashed var(--line);padding-top:8px;margin-top:8px}
+.item .srcs b{margin-right:8px;color:var(--ink2)}.item .srcs a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+/* ---------- 行情与日历 ---------- */
+.panel h4{font-size:14px;margin:18px 0 8px;color:var(--ink)}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 6px}
+.tw table{width:100%;border-collapse:collapse;font-size:13px}
+.tw th{font-size:11.5px;color:var(--mut);font-weight:600;text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tw th:first-child{text-align:left}
+.tw td{padding:8px 10px;border-bottom:1px solid var(--line2);font-variant-numeric:tabular-nums}
+.tw tr:last-child td{border-bottom:0}
+.tw td.num{text-align:right}.tw td.nm{font-weight:600;white-space:nowrap}.tw .cd{font-family:var(--mono);font-size:10.5px;color:var(--mut);margin-left:6px;font-weight:400}
+.tw td.up{color:var(--red)}.tw td.dn{color:var(--grn)}
+.tw .sub{font-size:12px;color:var(--mut)}
+.mk2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+.panel p.sub,.panel .anncard p{font-size:13px;color:var(--ink2)}
+.anncard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.anncard .rest{display:none}
+.usbar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}.usc{background:#fff;border:1px solid var(--line);border-radius:9px;padding:6px 12px;font-size:13px;display:flex;gap:8px}.usc .n{color:var(--ink2)}.usc .v{font-weight:600;font-variant-numeric:tabular-nums}.usc .v.up{color:var(--red)}.usc .v.dn{color:var(--grn)}
+.panel .hint .chip{font-size:11px}
+footer{font-size:12px;color:var(--mut);margin-top:26px;padding-top:12px;border-top:1px solid var(--line)}
+/* ---------- 窄屏 ---------- */
+@media(max-width:1480px){.bd .cd{display:none}.bd .px{font-size:12px}}
+@media(max-width:1180px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}.mk2{grid-template-columns:1fr}}
+@media(max-width:900px){
+ .app{grid-template-columns:1fr}
+ .side{position:sticky;top:0;z-index:5;height:auto;max-width:100vw;flex-direction:row;align-items:center;gap:8px;padding:8px 12px;overflow-x:auto;border-right:0;border-bottom:1px solid var(--line)}
+ .brand{border:0;margin:0;padding:0}.brand div{display:none}.grp,.side .foot,.nav .subs,.nav a .ct{display:none!important}
+ .nav{display:flex;gap:4px}.nav a{white-space:nowrap;padding:6px 10px}
+ .main{padding:16px 16px 30px}.imp td.n{width:auto}.imp td.s{width:auto}.imp{font-size:12.5px}.top h1{font-size:19px}.core .q4,.cw,.item .fv,.list{grid-template-columns:1fr}.core{padding:16px}.item{padding:14px 15px}
+ .top .meta{text-align:left}.anchor{top:-64px}.core{scroll-margin-top:64px}
+}
+@media(max-width:560px){.board{grid-template-columns:1fr}.bd .r1{flex-wrap:wrap}.hero{padding:13px 15px}.hero h2{font-size:16.5px}.hero .pts{grid-template-columns:1fr}}
+@media print{.side{display:none}.app{display:block}body.tabs .panel{display:block!important}.core,.item{break-inside:avoid}}
+.bd .nt{-webkit-line-clamp:2}
+.item .vd ul.ip{margin:4px 0 2px;padding-left:18px}.item .vd ul.ip li{font-size:13.5px;line-height:1.7;margin:1px 0;color:var(--ink2)}
+.item .vd .ipk{font-size:12px;font-weight:700;color:var(--teal);margin-top:6px}
+.bf{display:grid;gap:8px}.bfi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:13.5px;line-height:1.75;color:var(--ink2)}
+.bfi b.w{color:var(--ink);margin-right:8px}.bfi .bfn{display:block;color:var(--teal2);font-weight:600;font-size:13px;margin-top:2px}.bfi .bfs{font-size:12px;color:var(--mut)}.bfi .bfs a{color:var(--mut);text-decoration:underline;text-decoration-color:#c5cfd1}
+.bfi .bfr{font-size:11px;background:var(--grn-s);color:var(--grn);border-radius:9px;padding:0 7px;margin-right:6px;font-weight:600}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:16px;text-align:center;color:var(--mut);font-size:13px}
+.legend{font-size:12px;color:var(--mut);margin-top:16px}
+</style></head><body><div class="app"><aside class="side"><div class="brand"><span class="lg">RB</span><div><b>机器人产业链每日跟踪</b><span>十一家核心标的 · 早间版</span></div></div><div class="grp">概览</div><div class="nav"><a href="#p-s01" data-p="p-s01"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>今日总览</a></div><div class="grp">正文</div><div class="nav"><a href="#p-s02" data-p="p-s02"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 4 6-8"/></svg>技术路线迭代<span class="ct">1</span></a><div class="subs" data-p="p-s02"><a href="#ev-tx-apexio"><span class="d "></span>腾讯常驻具身模型</a></div><a href="#p-s03" data-p="p-s03"><svg viewBox="0 0 24 24"><path d="M3 21V7l9-4 9 4v14M9 21v-6h6v6"/></svg>公司与产业链进展<span class="ct">2</span></a><div class="subs" data-p="p-s03"><a href="#ev-sh-output"><span class="d "></span>上海产量近2万台</a><a href="#ev-lcf-retail"><span class="d "></span>零次方零售投用</a></div><a href="#p-s04" data-p="p-s04"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zM2 12h20M12 2c3 3 3 17 0 20M12 2c-3 3-3 17 0 20"/></svg>地缘政治与宏观<span class="ct">2</span></a><div class="subs" data-p="p-s04"><a href="#ev-ndaa-stall"><span class="d "></span>国防法芯片条款搁置</a><a href="#ev-nv-10q"><span class="d "></span>英伟达合规风险</a></div></div><div class="grp">参考</div><div class="nav"><a href="#p-s05" data-p="p-s05"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>其他动态<span class="ct">2</span></a><a href="#p-s06" data-p="p-s06"><svg viewBox="0 0 24 24"><path d="M4 5h16v16H4zM4 9h16M9 3v4M15 3v4"/></svg>关键事件日历</a></div><div class="foot">报告日 <b>2026-12-11</b><br>研究截止 <b>北京时间12月11日 07:40</b><br>行情 A股、港股为12月10日收盘（优必选港股收盘价补记）；美股为12月10日收盘<br>上一期：<a href="20261210_下午版_机器人产业链每日跟踪.html">12月10日下午版</a></div></aside><main class="main"><div class="top"><div><div class="crumb">机器人产业链每日跟踪 / 2026-12-11</div><h1>机器人产业链每日跟踪 · 早间版</h1></div><div class="meta">研究截止 <b>北京时间12月11日 07:40</b><br>覆盖窗口 12月10日 15:55 至 12月11日 07:40（北京时间；含美东12月10日全天）</div></div><section class="panel" id="p-s01"><div class="ov"><div class="hero"><div class="k">本期核心要闻概况</div><h2>美国芯片管制条款随国防授权法搁置；上海今年人形机器人产量近2万台；零次方零售机器人披露订单与营收</h2><ul class="pts"><li><a href="#core-1"><span class="i">01</span><span class="t">美众议院程序表决失败，芯片管制条款随国防法搁置</span></a></li><li><a href="#core-2"><span class="i">02</span><span class="t">上海今年人形机器人产量近2万台</span></a></li><li><a href="#core-3"><span class="i">03</span><span class="t">零次方4台人形机器人零售约3.5个月营收超20万元</span></a></li><li><a href="#core-4"><span class="i">04</span><span class="t">英伟达10-Q提示出口管制罚款风险，股价跌5.46%</span></a></li><li><a href="#core-5"><span class="i">05</span><span class="t">腾讯开源常驻式具身模型，真机成功率超π0.5</span></a></li></ul><p class="rt">评级维持：宇树科技负面（63号公告12月29日生效，出口许可时长决定出口节奏）；拓普集团负面（机器人执行器收入占比0.05%）；其余九家没有订单、产能或客户层面的新增证据，评级为中性；美国立法受阻属外部环境边际缓和，英伟达合规风险抬升国内端侧芯片采购的不确定性。</p></div></div><div class="secttl"><h3>十一家研判看板</h3><span>整机在前、零部件居中、数据采集在后；红为正面、绿为负面</span></div><div class="board"><div class="card bd s0"><div class="r1"><span><span class="nm">特斯拉</span><span class="cd">TSLA.O</span></span><span class="px">347.87美元，-0.33%<small class="pxt">美股12月10日收盘</small></span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="纳指大跌中仅小跌，Optimus量产证据仍缺">纳指大跌中仅小跌，Optimus量产证据仍缺</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">Figure AI</span><span class="cd">未上市</span></span><span class="px">未上市</span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="本版窗口内没有公司消息">本版窗口内没有公司消息</div></div></div><div class="card bd s-1"><div class="r1"><span><span class="nm">宇树科技</span><span class="cd">688836.SH</span></span><span class="px">726.88元，+1.47%<small class="pxt">A股12月10日收盘</small></span></div><div class="r2"><span class="st m1">负面</span><div class="nt" title="63号公告12月29日生效，出口许可时长是关键">63号公告12月29日生效，出口许可时长是关键</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">优必选</span><span class="cd">9880.HK</span></span><span class="px">62.85港元，+1.05%<small class="pxt">港股12月10日收盘</small></span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="港股收盘价补记，订单无新增">港股收盘价补记，订单无新增</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">三花智控</span><span class="cd">002050.SZ</span></span><span class="px">33.61元，+0.06%<small class="pxt">A股12月10日收盘</small></span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="执行器订单无新增证据">执行器订单无新增证据</div></div></div><div class="card bd s-1"><div class="r1"><span><span class="nm">拓普集团</span><span class="cd">601689.SH</span></span><span class="px">47.89元，-1.09%<small class="pxt">A股12月10日收盘</small></span></div><div class="r2"><span class="st m1">负面</span><div class="nt" title="执行器收入占比0.05%的披露影响延续">执行器收入占比0.05%的披露影响延续</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">绿的谐波</span><span class="cd">688017.SH</span></span><span class="px">289.82元，+1.79%<small class="pxt">A股12月10日收盘</small></span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="整机产量放大带动谐波出货，定点无新增">整机产量放大带动谐波出货，定点无新增</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">恒立液压</span><span class="cd">601100.SH</span></span><span class="px">104.75元，+0.61%<small class="pxt">A股12月10日收盘</small></span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="丝杠环节没有新增订单证据">丝杠环节没有新增订单证据</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">五洲新春</span><span class="cd">603667.SH</span></span><span class="px">52.61元，+1.58%<small class="pxt">A股12月10日收盘</small></span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="丝杠环节没有新增订单证据">丝杠环节没有新增订单证据</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">双环传动</span><span class="cd">002472.SZ</span></span><span class="px">41.35元，-1.17%<small class="pxt">A股12月10日收盘</small></span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="特斯拉自研齿轮仍是份额风险">特斯拉自研齿轮仍是份额风险</div></div></div><div class="card bd s0"><div class="r1"><span><span class="nm">创维数字</span><span class="cd">000810.SZ</span></span><span class="px">9.68元，-0.21%<small class="pxt">A股12月10日收盘</small></span></div><div class="r2"><span class="st n0">中性</span><div class="nt" title="数采业务本版窗口内没有公司消息">数采业务本版窗口内没有公司消息</div></div></div></div><div class="secttl cl"><h2><span class="num">§ 01</span>核心结论</h2><span>按重要性排序；每条可跳到正文</span></div><section class="card core" id="core-1"><div class="ch"><span class="no">01</span><span class="tg">国际环境与政策 · 美国芯片管制立法 · 程序受阻</span><span class="gos"><a class="go" href="#ev-ndaa-stall">查看正文 §04-1 →</a></span></div><h3>美国众议院12月10日以197比224否决2027财年国防授权法辩论规则，Blackwell级芯片对华禁售至少18个月等三项芯片管制条款随之搁置。</h3><div class="q4"><div class="qb nw"><div class="qk">新闻概况</div><p>美东12月10日，14名共和党议员与民主党一道否决了将1.15万亿美元国防授权法与FISA第702条续期一并提上辩论的程序性规则，票数197比224。法案文本12月8日公布，并入AI Overwatch、Chip Security、MATCH三项法案：Blackwell级芯片对华出口至少禁止18个月，先进芯片出口须定位追踪或库存监控，并收紧对华半导体设备出口。参议院前一日也未能推进其版本，众议院12月9日已通过延至2027年3月19日的临时拨款。民主党1月接掌众议院，本届国会剩余立法日不多。</p></div><div class="qb an"><div class="qk">分析研判</div><p>芯片管制并入必过法案的路径受挫，对华先进芯片立法管制在年内落地的概率下降，但条款仍在法案中，众议院修改后重新表决的可能性存在。即使通过，主要针对数据中心级芯片和制造设备，对机器人端侧芯片的直接约束有限。国内整机多数使用英伟达Jetson系列或国产芯片，美方行政层面收紧的方向仍在延续。对核心标的属外部环境的边际缓和，没有订单或产能层面的含义。</p></div><div class="qb nx"><div class="qk">下一验证点</div><p>众议院是否修改规则后再次表决；参议院版本走向与1月新国会的处理。</p></div><div class="qb rs"><div class="qk">风险与反向条件</div><p>若条款改为单独立法或由商务部以行政规则推出，对华芯片限制可能更快落地并扩至端侧芯片。</p></div></div><div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div><div class="src">来源：<a href="https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html" target="_blank" rel="noopener">CNBC：Chip export control bills in peril as House fails to advance defense authorization measure（美东12月10日）</a> · <a href="https://www.stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html" target="_blank" rel="noopener">Stars and Stripes：House Republicans tank a procedural vote, putting defense policy bill in jeopardy（美东12月10日）</a> · <a href="https://www.yahoo.com/news/politics/articles/gop-revolt-stalls-defense-surveillance-211910981.html" target="_blank" rel="noopener">Yahoo News（The Hill报道汇编）：GOP Revolt Stalls Defense, Surveillance Bills（美东12月10日）</a> · <a href="https://www.aichatdaily.com/ai-security/house-defense-bill-block-blackwell-class-ai-chip-sales" target="_blank" rel="noopener">AI Chat Daily：House defense bill would block Blackwell-class AI chip sales to China for 18 months or more（美东12月9日，条款编号）</a></div></section><section class="card core" id="core-2"><div class="ch"><span class="no">02</span><span class="tg">量产与规模化投用 · 地方产量数据</span><span class="gos"><a class="go" href="#ev-sh-output">查看正文 §03-1 →</a></span></div><h3>上海市经信委与杨浦区负责人12月9日称，上海今年人形机器人产量近2万台，2028年前推动8000台进工厂；产量已成规模，进厂部署仍以目标形式存在。</h3><div class="q4"><div class="qb nw"><div class="qk">新闻概况</div><p>上观新闻报道，首届具身智能产业大会12月9日在上海杨浦举行，百余家具身智能企业参会。上海市经信委和杨浦区相关负责人介绍，上海今年人形机器人产量近2万台，2028年前将推动8000台人形机器人进工厂。8000台目标出自10月12日启动的《上海市加快发展新一代智能制造行动》。工信部10月19日在国新办发布会上称，今年全国人形机器人整机产量预计突破10万台。</p></div><div class="qb an"><div class="qk">分析研判</div><p>这是地方主管部门口径的产量数据，可信度高于企业自报，按全国10万台的预计测算上海约占两成，与智元等整机厂集聚上海相符。产量统计包含教育科研、商演和数据采集用途，不等同于工厂投用；8000台进厂是到2028年的累计目标，约为今年产量的四成，说明工业场景部署仍远少于产量。大会主办方的核心诉求是对接订单和场景，反映供给端产能已领先于真实需求。对核心标的而言，产量放大带动减速器、丝杠和电机等零部件出货，但订单分布未披露。</p></div><div class="qb nx"><div class="qk">下一验证点</div><p>上海与全国2026年全年产量的正式统计；8000台进厂目标的分年度落实与首批场景名单。</p></div><div class="qb rs"><div class="qk">风险与反向条件</div><p>若工业场景订单跟不上产量扩张，整机厂库存和价格压力将向零部件供应商传导。</p></div></div><div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div><div class="src">来源：<a href="http://k.sina.com.cn/article_5953740931_162dee083067047h8i.html" target="_blank" rel="noopener">新浪（转载上观新闻）：今年上海制造近2万台人形机器人，订单和场景去哪儿找？（12月10日）</a> · <a href="https://m.thepaper.cn/newsDetail_forward_34235219" target="_blank" rel="noopener">澎湃新闻：上海到2028年推动8000台人形机器人进工厂（10月12日）</a> · <a href="https://finance.eastmoney.com/a/202610193900239920.html" target="_blank" rel="noopener">东方财富（转载每日经济新闻）：今年我国人形机器人整机产品产量预计将突破10万台（10月20日）</a></div></section><section class="card core" id="core-3"><div class="ch"><span class="no">03</span><span class="tg">量产与规模化投用 · 商业零售场景 · 单机营收</span><span class="gos"><a class="go" href="#ev-lcf-retail">查看正文 §03-2 →</a></span></div><h3>新华社报道，合肥零次方4台人形机器人自8月26日在商圈小店上岗，累计订单超1.5万单、营收超20万元，公司在近10个城市累计交付百余台。</h3><div class="q4"><div class="qb nw"><div class="qk">新闻概况</div><p>新华社12月10日报道，合肥零次方机器人有限公司的4台人形机器人8月26日同日在合肥罍街、合柴1972、贡街等地的小店上岗，售卖饮品、零食和礼品，为安徽首个具身智能无人零售规模化落地项目。最快16秒完成一单，平均不到20秒，抓取成功率超过90%。4台累计完成订单超1.5万单、营收超20万元。零次方创始人闵宇恒称公司已在近10个城市累计交付百余台；报道同时提到反应慢、软包装饮料抓取不稳、网络不稳定等问题。</p></div><div class="qb an"><div class="qk">分析研判</div><p>这是少见的带有订单量和营收数据的商用投用案例，按106天测算单台日均约35单、营收约470元，客单价约13元。商业零售任务结构简单、容错度高，验证的是连续运营和单机经济性，与工业产线的节拍和可靠性要求不可类比。百余台的累计交付规模仍小，难以构成大规模投用证据。服务场景先于工业场景跑通单机收支，为轮式和低成本整机提供了出货路径，对T链高价值零部件的拉动有限。</p></div><div class="qb nx"><div class="qk">下一验证点</div><p>零次方单台回本周期与复购数据；其他城市部署的订单与营收披露。</p></div><div class="qb rs"><div class="qk">风险与反向条件</div><p>若营收主要来自新奇效应，客流回落后单机收入下滑，商业零售部署的可持续性存疑。</p></div></div><div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div><div class="src">来源：<a href="https://www.163.com/dy/article/LDPLEH8A05346RC6.html" target="_blank" rel="noopener">新华社（经网易转载）：订单故事汇｜“小麦”，接单了（12月10日）</a> · <a href="https://sohu.com/a/1112800763_267106" target="_blank" rel="noopener">搜狐（转载新华社）：订单故事汇｜“小麦”，接单了（12月10日10:54）</a></div></section><section class="card core" id="core-4"><div class="ch"><span class="no">04</span><span class="tg">国际环境与政策 · 端侧算力供应商合规风险</span><span class="gos"><a class="go" href="#ev-nv-10q">查看正文 §04-2 →</a></span></div><h3>英伟达延迟提交的10-Q把出口管制相关罚款列为“合理可能”，新增CEO流失等风险因素；12月10日股价跌5.46%，近一个月累计跌约30%。</h3><div class="q4"><div class="qb nw"><div class="qk">新闻概况</div><p>英伟达美东12月9日收盘后提交三季度10-Q，称可能面临与美国出口管制相关、被评估为“合理可能”的罚款，新增关键人员尤其是黄仁勋流失与政府调查等风险因素。12月10日盘中，众议院议员批评黄仁勋此前的闭门证词。当日英伟达收于125.57美元、跌5.46%，成交2.56亿股；纳斯达克综合指数跌2.72%，标普500跌2.59%。美联储12月9日宣布加息25个基点，云算力客户Nscale融资受阻的报道同日发酵。</p></div><div class="qb an"><div class="qk">分析研判</div><p>英伟达是GR00T模型和Jetson Thor端侧平台的主要提供方，其合规调查扩大将增加对华出口审查的严格程度，国内整机厂采购高端端侧芯片的不确定性上升，国产芯片替代的必要性提高。罚款金额尚未量化，对英伟达机器人业务路线本身没有直接影响。加息叠加AI算力融资压力，成长股估值整体承压，物理AI板块的融资环境趋紧。特斯拉当日仅跌0.33%，T链定价暂未受到明显波及。</p></div><div class="qb nx"><div class="qk">下一验证点</div><p>英伟达董事会调查结论与罚款金额；美国商务部对英伟达对华出货的执法动作。</p></div><div class="qb rs"><div class="qk">风险与反向条件</div><p>若调查结论导致对华受控产品出货全面收紧，国内整机厂端侧芯片采购将被迫加速切换。</p></div></div><div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div><div class="src">来源：<a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-10-221514015.html" target="_blank" rel="noopener">Motley Fool（经Yahoo Finance）：Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q</a> · <a href="https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5079833" target="_blank" rel="noopener">Investing.com：Why is NVIDIA stock sliding today?（美东12月10日）</a> · <a href="https://aroundprague.cz/en/news/us/why-is-nvidia-stock-down-today-shares-fall-5-3-to-125-78-as-tech-sell-off-hits" target="_blank" rel="noopener">Around Prague（美股收盘数据）：Nvidia shares fall as tech sell-off hits Wall Street（美东12月10日）</a></div></section><section class="card core" id="core-5"><div class="ch"><span class="no">05</span><span class="tg">智能化进展 · 物理AI开源 · 真机评测</span><span class="gos"><a class="go" href="#ev-tx-apexio">查看正文 §02-1 →</a></span></div><h3>腾讯开源具身模型Hy-Embodied-Apexio-1.0，以分层认知架构支持机器人常驻运行，真机评测成功率83.3%、高于π0.5的66.7%。</h3><div class="q4"><div class="qb nw"><div class="qk">新闻概况</div><p>腾讯团队12月8日在arXiv发布Hy-Embodied-Apexio-1.0论文，12月10日上线Hugging Face每日论文。模型采用慢思考规划与快速响应两层认知结构，下接感知、动作和预测专家。论文称在保持95%成功率的同时把慢思考模块的输入token率降低74%，空场景待机误唤醒5%，动作延迟7.8至28.1毫秒，预训练数据最多3.06万有效小时的跨本体机器人与人类数据。仿真RoboTwin 2.0平均成功率79.4%，真机评测83.3%对π0.5的66.7%；GitHub已公开代码，1B至7B多个权重上线Hugging Face。</p></div><div class="qb an"><div class="qk">分析研判</div><p>研究重点从单次任务成功率转向长时间常驻运行的算力成本和响应延迟，正对应服务场景部署需要解决的问题。真机对比为团队自测，任务数量和场景未经第三方复现，16.6个百分点的领先需谨慎看待。互联网大厂开源多尺寸权重，降低了中小整机厂的模型门槛，整机厂的竞争重心向本体成本和场景数据转移。对量产时间表的影响在服务类整机，工业场景仍受可靠性约束。</p></div><div class="qb nx"><div class="qk">下一验证点</div><p>第三方在真机上的复现结果；腾讯与整机厂的合作部署案例。</p></div><div class="qb rs"><div class="qk">风险与反向条件</div><p>若第三方复现成功率明显低于论文，常驻式架构对部署时间表的缩短作用有限。</p></div></div><div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div><div class="src">来源：<a href="https://huggingface.co/papers/2612.13810" target="_blank" rel="noopener">Hugging Face Papers：Hy-Embodied-Apexio-1.0（腾讯，arXiv 2612.13810，12月8日）</a> · <a href="https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0" target="_blank" rel="noopener">GitHub：Tencent-Hunyuan/Hy-Embodied-Apexio-1.0</a></div></section><div class="secttl"><h3>本期全部条目</h3><span>点击跳转到正文</span></div><div class="list"><a class="li" href="#ev-tx-apexio"><span class="sx">§02-1</span><span class="tt">腾讯常驻具身模型<small>物理AI · 开源 · 真机评测 · 本期新增</small></span></a><a class="li" href="#ev-sh-output"><span class="sx">§03-1</span><span class="tt">上海产量近2万台<small>量产 · 地方产量数据 · 本期新增</small></span></a><a class="li" href="#ev-lcf-retail"><span class="sx">§03-2</span><span class="tt">零次方零售投用<small>规模化投用 · 商业零售 · 本期新增</small></span></a><a class="li" href="#ev-ndaa-stall"><span class="sx">§04-1</span><span class="tt">国防法芯片条款搁置<small>国际环境 · 美国 · 立法受阻 · 本期新增</small></span></a><a class="li" href="#ev-nv-10q"><span class="sx">§04-2</span><span class="tt">英伟达合规风险<small>国际环境 · 端侧算力 · 宏观 · 本期新增</small></span></a></div></section><section class="panel" id="p-s02"><h2><span class="num">§ 02</span>技术路线迭代</h2><p class="hint">零部件路线、整机路线、物理AI（大脑）、运动控制（小脑）、灵巧手、电子皮肤：区分研究发布、样机、量产导入，判断是否缩短量产和部署时间表。</p>
+<span class="anchor" id="ev-tx-apexio"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">物理AI · 开源 · 真机评测</span><span class="age new">本期新增</span></div>
+  <h3>腾讯开源Hy-Embodied-Apexio-1.0：分层认知架构支持机器人常驻运行，真机成功率83.3%高于π0.5的66.7%</h3>
+  <div class="vd"><p class="c"><b>研判：</b>物理AI研究转向常驻运行的成本与延迟，利于服务场景部署，工业场景仍受可靠性约束。</p><p class="rk2"><b>风险提示：</b>若第三方复现明显低于论文，对部署时间表的缩短作用有限。</p><p class="x"><b>下一验证点：</b>第三方真机复现；与整机厂的合作部署。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>发布：arXiv 2612.13810，12月8日；12月10日上线Hugging Face每日论文；作者21人，腾讯团队。</li><li>架构：慢思考规划与快速响应两层认知，下接感知、动作、预测专家。</li><li>效率：保持95%成功率下慢思考输入token率降低74%；空场景误唤醒5%；动作延迟7.8至28.1毫秒。</li><li>评测：RoboTwin 2.0仿真平均79.4%；真机83.3%对π0.5的66.7%；预训练数据最多3.06万有效小时。</li><li>开源：GitHub公开代码，1B、3B、4B、7B等权重上线Hugging Face。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>瞄准常驻运行成本。</b>降低待机与规划算力，对应服务场景长时间部署。</li><li><b>真机对比为自测。</b>任务数与场景未经第三方复现。</li><li><b>模型门槛下降。</b>多尺寸权重开源，整机竞争转向本体成本和场景数据。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://huggingface.co/papers/2612.13810" target="_blank" rel="noopener">Hugging Face Papers：Hy-Embodied-Apexio-1.0（腾讯，arXiv 2612.13810，12月8日）</a> · <a href="https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0" target="_blank" rel="noopener">GitHub：Tencent-Hunyuan/Hy-Embodied-Apexio-1.0</a></div>
+</article></section><section class="panel" id="p-s03"><h2><span class="num">§ 03</span>公司与产业链进展</h2><p class="hint">整机与零部件：区分公司披露与媒体报道，区分送样、定点、认证量产、批量订单、对外交付；重点看量产迹象和大规模投用证据。</p>
+<span class="anchor" id="ev-sh-output"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">量产 · 地方产量数据</span><span class="age new">本期新增</span></div>
+  <h3>上海市经信委：上海今年人形机器人产量近2万台，2028年前推动8000台进工厂</h3>
+  <div class="vd"><p class="c"><b>研判：</b>国内人形机器人产量已达万台级，工业场景部署明显滞后，零部件出货随产量放大。</p><div class="ipk">对标的的影响</div><ul class="ip"><li>绿的谐波、双环传动：谐波与行星减速器出货随整机产量放大，订单分布未披露。</li></ul><p class="rk2"><b>风险提示：</b>若工业订单跟不上产量扩张，整机库存和价格压力向零部件传导。</p><p class="x"><b>下一验证点：</b>全年产量正式统计；8000台进厂目标的年度分解与首批场景。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>场合：首届具身智能产业大会，12月9日，上海杨浦，百余家具身智能企业参会（上观新闻）。</li><li>产量：上海今年人形机器人产量近2万台（市经信委、杨浦区负责人）。</li><li>目标：2028年前推动8000台人形机器人进工厂，出自10月12日启动的上海新一代智能制造行动。</li><li>全国：工信部10月19日称今年全国人形机器人整机产量预计突破10万台。</li><li>活动：发布具身智能产业运营平台，链主企业与重点企业闭门对接首批试点场景。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>上海约占全国两成。</b>按全国10万台预计测算，与整机厂集聚相符。</li><li><b>产量领先于进厂。</b>8000台为2028年累计目标，约为今年产量的四成。</li><li><b>供给找需求。</b>大会核心议题是订单与场景对接。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="http://k.sina.com.cn/article_5953740931_162dee083067047h8i.html" target="_blank" rel="noopener">新浪（转载上观新闻）：今年上海制造近2万台人形机器人，订单和场景去哪儿找？（12月10日）</a> · <a href="https://m.thepaper.cn/newsDetail_forward_34235219" target="_blank" rel="noopener">澎湃新闻：上海到2028年推动8000台人形机器人进工厂（10月12日）</a> · <a href="https://finance.eastmoney.com/a/202610193900239920.html" target="_blank" rel="noopener">东方财富（转载每日经济新闻）：今年我国人形机器人整机产品产量预计将突破10万台（10月20日）</a></div>
+</article>
+<span class="anchor" id="ev-lcf-retail"></span><article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">规模化投用 · 商业零售</span><span class="age new">本期新增</span></div>
+  <h3>新华社：零次方4台人形机器人在合肥商圈小店运营约3.5个月，累计订单超1.5万单、营收超20万元</h3>
+  <div class="vd"><p class="c"><b>研判：</b>服务零售场景跑通单机收支，规模尚小，对高价值零部件拉动有限。</p><p class="rk2"><b>风险提示：</b>若营收依赖新奇效应，客流回落后单机收入下滑。</p><p class="x"><b>下一验证点：</b>单台回本周期与复购；其他城市的订单与营收。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>主体：合肥零次方机器人有限公司，4台人形机器人8月26日同日在罍街、合柴1972、贡街等小店上岗（新华社12月10日）。</li><li>效率：最快16秒完成一单，平均不到20秒，抓取成功率超过90%。</li><li>经营：4台累计订单超1.5万单、营收超20万元。</li><li>规模：公司在近10个城市累计交付百余台（创始人闵宇恒）。</li><li>问题：反应慢、软包装饮料抓取不稳、网络不稳定。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>单机经济性可测算。</b>单台日均约35单、营收约470元，客单价约13元。</li><li><b>场景容错度高。</b>不能外推到工业产线。</li><li><b>规模仍小。</b>百余台累计交付不构成大规模投用证据。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://www.163.com/dy/article/LDPLEH8A05346RC6.html" target="_blank" rel="noopener">新华社（经网易转载）：订单故事汇｜“小麦”，接单了（12月10日）</a> · <a href="https://sohu.com/a/1112800763_267106" target="_blank" rel="noopener">搜狐（转载新华社）：订单故事汇｜“小麦”，接单了（12月10日10:54）</a></div>
+</article></section><section class="panel" id="p-s04"><h2><span class="num">§ 04</span>地缘政治与宏观</h2><p class="hint">本期聚焦美国国防授权法案的审议进展、英伟达披露的出口合规风险，以及美联储加息后的科技股表现。</p>
+<span class="anchor" id="ev-ndaa-stall"></span><article class="item">
+  <div class="ih"><span class="rk">1</span><span class="tg">国际环境 · 美国 · 立法受阻</span><span class="age new">本期新增</span></div>
+  <h3>美国众议院以197比224否决2027财年国防授权法辩论规则，Blackwell对华禁售等三项芯片管制条款随法案搁置</h3>
+  <div class="vd"><p class="c"><b>研判：</b>美国对华芯片立法管制年内落地概率下降，属外部环境的边际缓和。</p><p class="rk2"><b>风险提示：</b>若改由单独立法或商务部行政规则推出，限制可能更快落地并扩至端侧芯片。</p><p class="x"><b>下一验证点：</b>众议院再次表决；1月新国会的处理。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>表决：美东12月10日，14名共和党议员与民主党联手，197比224否决国防授权法与FISA第702条续期的辩论规则（Stars and Stripes、CNBC）。</li><li>法案：1.15万亿美元，文本12月8日公布，并入AI Overwatch、Chip Security、MATCH三项法案。</li><li>条款：Blackwell级芯片对华出口禁止至少18个月；先进芯片出口须定位追踪或库存监控；收紧对华半导体设备出口。</li><li>参众两院：参议院前一日未能推进其版本；众议院12月9日通过延至2027年3月19日的临时拨款。</li><li>时间：民主党1月接掌众议院，剩余立法日不多。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>年内落地概率下降。</b>条款仍在法案中，修改后可能重新表决。</li><li><b>端侧约束有限。</b>条款主要针对数据中心芯片和制造设备。</li><li><b>行政收紧方向延续。</b>立法受阻不影响商务部规则路径。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html" target="_blank" rel="noopener">CNBC：Chip export control bills in peril as House fails to advance defense authorization measure（美东12月10日）</a> · <a href="https://www.stripes.com/theaters/us/2026-12-10/house-defense-policy-bill-in-jeopardy-23723760.html" target="_blank" rel="noopener">Stars and Stripes：House Republicans tank a procedural vote, putting defense policy bill in jeopardy（美东12月10日）</a> · <a href="https://www.yahoo.com/news/politics/articles/gop-revolt-stalls-defense-surveillance-211910981.html" target="_blank" rel="noopener">Yahoo News（The Hill报道汇编）：GOP Revolt Stalls Defense, Surveillance Bills（美东12月10日）</a> · <a href="https://www.aichatdaily.com/ai-security/house-defense-bill-block-blackwell-class-ai-chip-sales" target="_blank" rel="noopener">AI Chat Daily：House defense bill would block Blackwell-class AI chip sales to China for 18 months or more（美东12月9日，条款编号）</a></div>
+</article>
+<span class="anchor" id="ev-nv-10q"></span><article class="item">
+  <div class="ih"><span class="rk">2</span><span class="tg">国际环境 · 端侧算力 · 宏观</span><span class="age new">本期新增</span></div>
+  <h3>英伟达10-Q把出口管制相关罚款列为“合理可能”，12月10日股价跌5.46%，美联储加息后美股科技股普跌</h3>
+  <div class="vd"><p class="c"><b>研判：</b>端侧算力龙头合规风险上升，国内整机厂芯片国产替代的必要性提高。</p><p class="rk2"><b>风险提示：</b>若对华受控产品出货全面收紧，国内整机端侧芯片采购被迫加速切换。</p><p class="x"><b>下一验证点：</b>董事会调查结论与罚款金额；商务部执法动作。</p></div>
+  <div class="fv"><div class="blk"><div class="kicker">关键事实</div><ul><li>披露：美东12月9日收盘后提交三季度10-Q，称出口管制相关罚款“合理可能”，新增黄仁勋等关键人员流失与政府调查风险因素（Investing.com、Motley Fool）。</li><li>国会：12月10日众议院议员批评黄仁勋闭门证词（Investing.com）。</li><li>股价：12月10日收125.57美元，跌5.46%，成交2.56亿股，近一个月跌约30%。</li><li>宏观：美联储12月9日加息25个基点；纳指跌2.72%、标普500跌2.59%。</li><li>参照：特斯拉12月10日收347.87美元，跌0.33%（腾讯行情）。</li></ul></div><div class="blk view"><div class="kicker">分析</div><ul><li><b>端侧芯片采购不确定性上升。</b>合规调查扩大将加严对华出口审查。</li><li><b>罚款未量化。</b>对英伟达机器人平台路线没有直接影响。</li><li><b>融资环境趋紧。</b>加息与算力融资压力压制成长股估值。</li></ul></div></div>
+  <div class="mx"><span class="chip n0">十一家核心标的均为中性</span></div>
+  <div class="srcs"><b>来源</b><a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-10-221514015.html" target="_blank" rel="noopener">Motley Fool（经Yahoo Finance）：Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q</a> · <a href="https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5079833" target="_blank" rel="noopener">Investing.com：Why is NVIDIA stock sliding today?（美东12月10日）</a> · <a href="https://aroundprague.cz/en/news/us/why-is-nvidia-stock-down-today-shares-fall-5-3-to-125-78-as-tech-sell-off-hits" target="_blank" rel="noopener">Around Prague（美股收盘数据）：Nvidia shares fall as tech sell-off hits Wall Street（美东12月10日）</a></div>
+</article></section><section class="panel" id="p-s05"><h2><span class="num">§ 05</span>其他动态</h2><p class="hint">辅助参考：未达正文门槛、但与跟踪标的相关的公告和进展，每条一句事实加一句研判。</p><div class="bf"><div class="bfi"><b class="w">宇树科技 · 王兴兴</b>王兴兴12月10日在杭州国际人工智能开放创新会议称，具身智能机器人的“GPT时刻”基本接近临界点，依据是海外头部大模型公司大规模自造机器人、采集数据，预计明年会有很多惊喜（管理层说法）。<span class="bfn">口径与10月工博会“一两年内”的判断一致，没有给出量产或交付时间表，对宇树出口许可风险没有缓释作用。</span><span class="bfs"><a href="http://zx.sina.cn/push/2026-12-10/zx-inkcrnar8895610.d.html" target="_blank" rel="noopener">新浪资讯（界面新闻/每经）：王兴兴称具身智能“GPT时刻”基本接近临界点（12月10日）</a></span></div><div class="bfi"><b class="w">中国兵器 · 军用人形机器人</b><span class="bfr">风险提示</span>路透12月10日报道，中国兵器在珠海航展展出披甲人形机器人士兵原型，公司代表称距战场部署仍有距离；环球时报社评称腿式机器人出口管制部分因一些产品军民边界不清。<span class="bfn">海外把中国人形机器人与军事用途关联的报道增多，美方扩大对中国机器人限制的依据随之增加。</span><span class="bfs"><a href="https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/humanoid-robot-soldier-china-air-show/" target="_blank" rel="noopener">Japan Times（路透）：Humanoid robot soldier wows China air show, but combat use may be years away（12月10日）</a></span></div></div></section><section class="panel" id="p-s06"><h2><span class="num">§ 06</span>关键事件日历</h2><p class="hint">未来两周及重要远期节点。</p><div class="tw"><table><thead><tr><th style="width:170px;text-align:left">时间</th><th style="text-align:left">事件与跟踪要点</th><th style="width:150px;text-align:left">涉及标的</th></tr></thead><tbody><tr><td class="nm" style="white-space:normal">12月中旬（媒体口径）</td><td style="white-space:normal"><b>中美元首会晤（迈阿密）；美国国防授权法众议院再表决；强制国标立项批复</b><br><span class="sub">芯片管制条款是否保留；9项强制国标是否批准立项</span></td><td class="sub" style="white-space:normal">全部核心标的</td></tr><tr><td class="nm" style="white-space:normal">12月16日至18日</td><td style="white-space:normal"><b>火山引擎 FORCE 大会（上海）</b><br><span class="sub">具身智能模型与机器人合作方</span></td><td class="sub" style="white-space:normal">宇树科技、优必选</td></tr><tr><td class="nm" style="white-space:normal">12月17日；12月18日</td><td style="white-space:normal"><b>卢特尼克参议院作证；优必选临时股东会</b><br><span class="sub">对华芯片执法；22亿元授信议案</span></td><td class="sub" style="white-space:normal">优必选、全部核心标的</td></tr><tr><td class="nm" style="white-space:normal">12月18日至19日；12月20日前后</td><td style="white-space:normal"><b>GAIR 2026（深圳前海）；海关稀土永磁分项出口数据（11月）</b><br><span class="sub">具身智能嘉宾发言；磁材出口量</span></td><td class="sub" style="white-space:normal">三花智控、特斯拉</td></tr><tr><td class="nm" style="white-space:normal">12月22日至23日</td><td style="white-space:normal"><b>第三届中国具身智能与人形机器人创新峰会（苏州）</b><br><span class="sub">整机厂量产与工业场景出货占比</span></td><td class="sub" style="white-space:normal">宇树科技、优必选</td></tr><tr><td class="nm" style="white-space:normal">12月29日</td><td style="white-space:normal"><b>63号公告（腿式机器人出口管制）生效</b><br><span class="sub">首批许可受理与发证时长；宇树影响评估公告</span></td><td class="sub" style="white-space:normal">宇树科技</td></tr><tr><td class="nm" style="white-space:normal">2027年1月</td><td style="white-space:normal"><b>CES 2027；稀土管制暂停期1月10日到期；新一届国会；特斯拉四季度业绩</b><br><span class="sub">中国厂商展品出境许可；暂停期是否续期；芯片管制条款去向；Optimus 产量口径</span></td><td class="sub" style="white-space:normal">特斯拉、宇树科技</td></tr><tr><td class="nm" style="white-space:normal">2027年1月30日</td><td style="white-space:normal"><b>日本新增6项技术对外转让事前报告实施</b><br><span class="sub">伺服与磁材相关日系在华合作审批</span></td><td class="sub" style="white-space:normal">三花智控、恒立液压</td></tr></tbody></table></div><p class="legend">影响评级五档：显著正面、正面、中性、负面、显著负面（A股口径红为正面、绿为负面），表示本期消息的边际影响，不是股价预测；本看板只做信息跟踪与研判，不构成投资建议。</p></section><footer>仅供参考，不构成投资建议</footer></main></div><script>
+(function(){
+  document.body.classList.add('tabs');
+  var panels=[].slice.call(document.querySelectorAll('.panel'));
+  function show(pid, target){
+    panels.forEach(function(p){p.classList.toggle('show', p.id===pid);});
+    document.querySelectorAll('.nav > a[data-p]').forEach(function(a){a.classList.toggle('on', a.getAttribute('data-p')===pid);});
+    document.querySelectorAll('.nav .subs').forEach(function(s){s.classList.toggle('open', s.getAttribute('data-p')===pid);});
+    document.querySelectorAll('.nav .subs a').forEach(function(a){a.classList.toggle('on', target && a.getAttribute('href')==='#'+target);});
+    if(target){
+      var el=document.getElementById(target);
+      if(el){
+        el.scrollIntoView({block:'start'});
+        var card=el.nextElementSibling;
+        if(card&&card.classList.contains('item')){card.classList.add('flash');setTimeout(function(){card.classList.remove('flash');},1600);}
+      }
+    } else { window.scrollTo(0,0); }
+  }
+  function route(){
+    var h=(location.hash||'#p-s01').slice(1);
+    var el=document.getElementById(h);
+    if(!el){show('p-s01');return;}
+    if(el.classList.contains('panel')){show(h);return;}
+    var p=el.closest('.panel');
+    show(p?p.id:'p-s01', h);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script></body></html>
